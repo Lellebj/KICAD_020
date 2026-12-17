@@ -19865,7 +19865,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-32_W15.24mm_LongPads"
+		(property "Footprint" "Package_DIP:DIP-32_W15.24mm_Socket_LongPads"
 			(at 50.8 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -20044,7 +20044,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-32_W15.24mm_LongPads"
+		(property "Footprint" "Package_LCC:PLCC-32_THT-Socket"
 			(at 137.16 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -21257,7 +21257,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_2x10_P2.54mm_Vertical"
 			(at 57.15 128.27 0)
 			(hide yes)
 			(show_name no)
