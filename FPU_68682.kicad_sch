@@ -4639,7 +4639,7 @@
 					(unit 1)
 				)
 			)
-			(project "SRAM32_Board_V2.0"
+			(project "SRAM32_Board"
 				(path "/de2e20ff-c635-44bc-987b-a6d672226b31/30fc9e33-55db-4452-b4a2-fa6fdd08fef7"
 					(reference "#PWR0194")
 					(unit 1)
@@ -4924,7 +4924,7 @@
 					(unit 2)
 				)
 			)
-			(project "SRAM32_Board_V2.0"
+			(project "SRAM32_Board"
 				(path "/de2e20ff-c635-44bc-987b-a6d672226b31/30fc9e33-55db-4452-b4a2-fa6fdd08fef7"
 					(reference "IC882")
 					(unit 2)
@@ -5006,7 +5006,7 @@
 			(uuid "9be02da2-d277-4abe-a1b4-c517b067be2a")
 		)
 		(instances
-			(project "SRAM32_Board_V2.0"
+			(project "SRAM32_Board"
 				(path "/de2e20ff-c635-44bc-987b-a6d672226b31/30fc9e33-55db-4452-b4a2-fa6fdd08fef7"
 					(reference "C226")
 					(unit 1)
@@ -5088,7 +5088,7 @@
 			(uuid "56a37d13-f5ff-44f4-9e2c-93facbd0b1f0")
 		)
 		(instances
-			(project "SRAM32_Board_V2.0"
+			(project "SRAM32_Board"
 				(path "/de2e20ff-c635-44bc-987b-a6d672226b31/30fc9e33-55db-4452-b4a2-fa6fdd08fef7"
 					(reference "C218")
 					(unit 1)
@@ -5170,7 +5170,7 @@
 			(uuid "a86e3e56-de6f-46e3-a9b5-08daa28a4833")
 		)
 		(instances
-			(project "SRAM32_Board_V2.0"
+			(project "SRAM32_Board"
 				(path "/de2e20ff-c635-44bc-987b-a6d672226b31/30fc9e33-55db-4452-b4a2-fa6fdd08fef7"
 					(reference "C222")
 					(unit 1)
@@ -5252,7 +5252,7 @@
 			(uuid "c36f555f-9be1-4a36-ad4f-df9ad4cbcd6e")
 		)
 		(instances
-			(project "SRAM32_Board_V2.0"
+			(project "SRAM32_Board"
 				(path "/de2e20ff-c635-44bc-987b-a6d672226b31/30fc9e33-55db-4452-b4a2-fa6fdd08fef7"
 					(reference "C210")
 					(unit 1)
@@ -5334,7 +5334,7 @@
 			(uuid "4f1ee4c2-2c4f-4976-a530-7e410abd5aa7")
 		)
 		(instances
-			(project "SRAM32_Board_V2.0"
+			(project "SRAM32_Board"
 				(path "/de2e20ff-c635-44bc-987b-a6d672226b31/30fc9e33-55db-4452-b4a2-fa6fdd08fef7"
 					(reference "C202")
 					(unit 1)
@@ -5416,7 +5416,7 @@
 			(uuid "399cef0f-83a3-400d-9a21-ccf18806e691")
 		)
 		(instances
-			(project "SRAM32_Board_V2.0"
+			(project "SRAM32_Board"
 				(path "/de2e20ff-c635-44bc-987b-a6d672226b31/30fc9e33-55db-4452-b4a2-fa6fdd08fef7"
 					(reference "C204")
 					(unit 1)
@@ -5498,7 +5498,7 @@
 			(uuid "86e78df7-6d3b-430c-b9cd-08141425fafb")
 		)
 		(instances
-			(project "SRAM32_Board_V2.0"
+			(project "SRAM32_Board"
 				(path "/de2e20ff-c635-44bc-987b-a6d672226b31/30fc9e33-55db-4452-b4a2-fa6fdd08fef7"
 					(reference "C208")
 					(unit 1)
@@ -5580,7 +5580,7 @@
 			(uuid "ec19d048-95cd-42d4-b3f1-ad8553ab83f9")
 		)
 		(instances
-			(project "SRAM32_Board_V2.0"
+			(project "SRAM32_Board"
 				(path "/de2e20ff-c635-44bc-987b-a6d672226b31/30fc9e33-55db-4452-b4a2-fa6fdd08fef7"
 					(reference "C224")
 					(unit 1)
@@ -5664,7 +5664,7 @@
 					(unit 1)
 				)
 			)
-			(project "SRAM32_Board_V2.0"
+			(project "SRAM32_Board"
 				(path "/de2e20ff-c635-44bc-987b-a6d672226b31/30fc9e33-55db-4452-b4a2-fa6fdd08fef7"
 					(reference "#PWR0192")
 					(unit 1)
@@ -5746,7 +5746,7 @@
 			(uuid "ef4324fa-4eba-4d0e-92af-b0958071260d")
 		)
 		(instances
-			(project "SRAM32_Board_V2.0"
+			(project "SRAM32_Board"
 				(path "/de2e20ff-c635-44bc-987b-a6d672226b31/30fc9e33-55db-4452-b4a2-fa6fdd08fef7"
 					(reference "C206")
 					(unit 1)
@@ -6029,7 +6029,7 @@
 					(unit 1)
 				)
 			)
-			(project "SRAM32_Board_V2.0"
+			(project "SRAM32_Board"
 				(path "/de2e20ff-c635-44bc-987b-a6d672226b31/30fc9e33-55db-4452-b4a2-fa6fdd08fef7"
 					(reference "IC882")
 					(unit 1)
@@ -6111,7 +6111,7 @@
 			(uuid "5e8a1bbc-43c1-44d4-8715-61b1015da34b")
 		)
 		(instances
-			(project "SRAM32_Board_V2.0"
+			(project "SRAM32_Board"
 				(path "/de2e20ff-c635-44bc-987b-a6d672226b31/30fc9e33-55db-4452-b4a2-fa6fdd08fef7"
 					(reference "C212")
 					(unit 1)
@@ -6193,7 +6193,7 @@
 			(uuid "f3719574-0b20-4f71-b645-f3795e385fdf")
 		)
 		(instances
-			(project "SRAM32_Board_V2.0"
+			(project "SRAM32_Board"
 				(path "/de2e20ff-c635-44bc-987b-a6d672226b31/30fc9e33-55db-4452-b4a2-fa6fdd08fef7"
 					(reference "C220")
 					(unit 1)
@@ -6271,7 +6271,7 @@
 			(uuid "f382dcb1-40e9-4c60-9f51-d1a059b151c1")
 		)
 		(instances
-			(project "SRAM32_Board_V2.0"
+			(project "SRAM32_Board"
 				(path "/de2e20ff-c635-44bc-987b-a6d672226b31/30fc9e33-55db-4452-b4a2-fa6fdd08fef7"
 					(reference "#PWR0106")
 					(unit 1)
@@ -6355,7 +6355,7 @@
 					(unit 1)
 				)
 			)
-			(project "SRAM32_Board_V2.0"
+			(project "SRAM32_Board"
 				(path "/de2e20ff-c635-44bc-987b-a6d672226b31/30fc9e33-55db-4452-b4a2-fa6fdd08fef7"
 					(reference "#PWR0193")
 					(unit 1)
@@ -6437,7 +6437,7 @@
 			(uuid "f9be67ce-05f6-4e0e-8801-0a4afc6ff590")
 		)
 		(instances
-			(project "SRAM32_Board_V2.0"
+			(project "SRAM32_Board"
 				(path "/de2e20ff-c635-44bc-987b-a6d672226b31/30fc9e33-55db-4452-b4a2-fa6fdd08fef7"
 					(reference "C214")
 					(unit 1)
@@ -6519,7 +6519,7 @@
 			(uuid "2d1db20d-6a30-41b8-9493-93eac94b2e5f")
 		)
 		(instances
-			(project "SRAM32_Board_V2.0"
+			(project "SRAM32_Board"
 				(path "/de2e20ff-c635-44bc-987b-a6d672226b31/30fc9e33-55db-4452-b4a2-fa6fdd08fef7"
 					(reference "C216")
 					(unit 1)
@@ -6597,7 +6597,7 @@
 			(uuid "ee5875ba-18ca-4e35-bf0d-bb19b02b88b1")
 		)
 		(instances
-			(project "SRAM32_Board_V2.0"
+			(project "SRAM32_Board"
 				(path "/de2e20ff-c635-44bc-987b-a6d672226b31/30fc9e33-55db-4452-b4a2-fa6fdd08fef7"
 					(reference "#PWR0105")
 					(unit 1)
@@ -6679,7 +6679,7 @@
 			(uuid "8cdfa676-065a-4059-b969-0b8e66ff9443")
 		)
 		(instances
-			(project "SRAM32_Board_V2.0"
+			(project "SRAM32_Board"
 				(path "/de2e20ff-c635-44bc-987b-a6d672226b31/30fc9e33-55db-4452-b4a2-fa6fdd08fef7"
 					(reference "C228")
 					(unit 1)
