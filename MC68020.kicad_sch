@@ -7980,7 +7980,7 @@
 			(uuid "d1ecd4b8-508d-4a54-9bbd-40dae44b5f98")
 		)
 		(instances
-			(project "LBEC020-EPM7128S"
+			(project "LBEC020-EPM7128S_V2.0"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b/f8a87689-185e-4f9c-ac4e-9464c976e2d8"
 					(reference "#FLG0101")
 					(unit 1)
@@ -8058,7 +8058,7 @@
 			(uuid "4b7f5e04-b896-40a0-803d-3c216406b09d")
 		)
 		(instances
-			(project "LBEC020-EPM7128S"
+			(project "LBEC020-EPM7128S_V2.0"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b/f8a87689-185e-4f9c-ac4e-9464c976e2d8"
 					(reference "#PWR05")
 					(unit 1)
@@ -8161,7 +8161,7 @@
 			(uuid "b6a745e3-eecf-4542-b2d1-5d4221d3ec99")
 		)
 		(instances
-			(project "LBEC020-EPM7128S"
+			(project "LBEC020-EPM7128S_V2.0"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b/f8a87689-185e-4f9c-ac4e-9464c976e2d8"
 					(reference "RN12")
 					(unit 1)
@@ -8237,7 +8237,7 @@
 			)
 		)
 		(instances
-			(project "LBEC020-EPM7128S"
+			(project "LBEC020-EPM7128S_V2.0"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b/f8a87689-185e-4f9c-ac4e-9464c976e2d8"
 					(reference "#SYM1")
 					(unit 1)
@@ -8316,7 +8316,7 @@
 			(uuid "977eb64a-fd83-4090-b13c-3d8a779591fc")
 		)
 		(instances
-			(project "LBEC020-EPM7128S"
+			(project "LBEC020-EPM7128S_V2.0"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b/f8a87689-185e-4f9c-ac4e-9464c976e2d8"
 					(reference "#FLG0102")
 					(unit 1)
@@ -8395,7 +8395,7 @@
 			(uuid "b4b5e1c3-bca3-41e4-8fe6-c36d6de1d329")
 		)
 		(instances
-			(project "LBEC020-EPM7128S"
+			(project "LBEC020-EPM7128S_V2.0"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b/f8a87689-185e-4f9c-ac4e-9464c976e2d8"
 					(reference "#PWR0113")
 					(unit 1)
@@ -8475,7 +8475,7 @@
 			(uuid "07128446-794d-4882-8333-5166475a7f2e")
 		)
 		(instances
-			(project "LBEC020-EPM7128S"
+			(project "LBEC020-EPM7128S_V2.0"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b/f8a87689-185e-4f9c-ac4e-9464c976e2d8"
 					(reference "#PWR0114")
 					(unit 1)
@@ -8553,7 +8553,7 @@
 			(uuid "47f09b61-79b6-4810-b5b5-a1fb4bfebd32")
 		)
 		(instances
-			(project "LBEC020-EPM7128S"
+			(project "LBEC020-EPM7128S_V2.0"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b/f8a87689-185e-4f9c-ac4e-9464c976e2d8"
 					(reference "#PWR0103")
 					(unit 1)
@@ -8631,7 +8631,7 @@
 			(uuid "1326a9a6-d501-4458-a6b8-8e0df9ca3319")
 		)
 		(instances
-			(project "LBEC020-EPM7128S"
+			(project "LBEC020-EPM7128S_V2.0"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b/f8a87689-185e-4f9c-ac4e-9464c976e2d8"
 					(reference "#PWR0102")
 					(unit 1)
@@ -9039,7 +9039,7 @@
 			(uuid "5974cf28-d76a-41f2-8bf9-2742b4eb18e0")
 		)
 		(instances
-			(project "LBEC020-EPM7128S"
+			(project "LBEC020-EPM7128S_V2.0"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b/f8a87689-185e-4f9c-ac4e-9464c976e2d8"
 					(reference "IC601")
 					(unit 2)
@@ -9117,7 +9117,7 @@
 			(uuid "13940546-b6fd-4a3a-9229-02ffa30d2a6a")
 		)
 		(instances
-			(project "LBEC020-EPM7128S"
+			(project "LBEC020-EPM7128S_V2.0"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b/f8a87689-185e-4f9c-ac4e-9464c976e2d8"
 					(reference "#PWR0124")
 					(unit 1)
@@ -9195,7 +9195,7 @@
 			(uuid "4202c4a4-84c2-466d-86a9-9edca8f99bcc")
 		)
 		(instances
-			(project "LBEC020-EPM7128S"
+			(project "LBEC020-EPM7128S_V2.0"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b/f8a87689-185e-4f9c-ac4e-9464c976e2d8"
 					(reference "#PWR07")
 					(unit 1)
@@ -9283,7 +9283,7 @@
 			(uuid "53658624-fea6-4d64-803f-5d95ad81b8c4")
 		)
 		(instances
-			(project "LBEC020-EPM7128S"
+			(project "LBEC020-EPM7128S_V2.0"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b/f8a87689-185e-4f9c-ac4e-9464c976e2d8"
 					(reference "X1")
 					(unit 1)
@@ -9361,7 +9361,7 @@
 			(uuid "abf53835-6aee-4be0-854b-bd29c0d333ec")
 		)
 		(instances
-			(project "LBEC020-EPM7128S"
+			(project "LBEC020-EPM7128S_V2.0"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b/f8a87689-185e-4f9c-ac4e-9464c976e2d8"
 					(reference "#PWR0115")
 					(unit 1)
@@ -9464,7 +9464,7 @@
 			(uuid "3253abd3-f302-49c1-9153-24993aedd6f4")
 		)
 		(instances
-			(project "LBEC020-EPM7128S"
+			(project "LBEC020-EPM7128S_V2.0"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b/f8a87689-185e-4f9c-ac4e-9464c976e2d8"
 					(reference "RN10")
 					(unit 1)
@@ -9869,7 +9869,7 @@
 			(uuid "296ad279-f2d9-4cdb-92b9-e0e8ef55fbed")
 		)
 		(instances
-			(project "LBEC020-EPM7128S"
+			(project "LBEC020-EPM7128S_V2.0"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b/f8a87689-185e-4f9c-ac4e-9464c976e2d8"
 					(reference "IC601")
 					(unit 1)
@@ -9990,7 +9990,7 @@
 			(uuid "60bfe360-791c-4b4d-8701-dc29f0022c68")
 		)
 		(instances
-			(project "LBEC020-EPM7128S"
+			(project "LBEC020-EPM7128S_V2.0"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b/f8a87689-185e-4f9c-ac4e-9464c976e2d8"
 					(reference "IC105")
 					(unit 1)
