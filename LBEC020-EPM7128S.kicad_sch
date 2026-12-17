@@ -12883,7 +12883,7 @@
 			(uuid "a9cd7cd6-ab47-4e61-a8a0-05814813f871")
 		)
 		(instances
-			(project "LBEC020-EPM7128S_V2.0"
+			(project "LBEC020-EPM7128S"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b"
 					(reference "#PWR02")
 					(unit 1)
@@ -12962,7 +12962,7 @@
 			(uuid "18155fb3-a876-4086-b02e-5df960bb5b8a")
 		)
 		(instances
-			(project "LBEC020-EPM7128S_V2.0"
+			(project "LBEC020-EPM7128S"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b"
 					(reference "H2")
 					(unit 1)
@@ -13041,7 +13041,7 @@
 			(uuid "32c1ece1-f2e9-4408-8774-3fc56e86d852")
 		)
 		(instances
-			(project "LBEC020-EPM7128S_V2.0"
+			(project "LBEC020-EPM7128S"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b"
 					(reference "H3")
 					(unit 1)
@@ -13119,7 +13119,7 @@
 			(uuid "7ed36518-7781-47bb-a1a7-7859a2fdb8cf")
 		)
 		(instances
-			(project "LBEC020-EPM7128S_V2.0"
+			(project "LBEC020-EPM7128S"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b"
 					(reference "#PWR04")
 					(unit 1)
@@ -13313,7 +13313,7 @@
 			(uuid "cc036e5c-15f2-4218-be37-d5aa3a35bd80")
 		)
 		(instances
-			(project "LBEC020-EPM7128S_V2.0"
+			(project "LBEC020-EPM7128S"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b"
 					(reference "J2")
 					(unit 1)
@@ -13531,7 +13531,7 @@
 			(uuid "e8221971-8c64-46a2-9a67-5a0aaf743051")
 		)
 		(instances
-			(project "LBEC020-EPM7128S_V2.0"
+			(project "LBEC020-EPM7128S"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b"
 					(reference "Mother_socket_IN_OUT1")
 					(unit 1)
@@ -13610,7 +13610,7 @@
 			(uuid "834dcd73-b19d-42af-9077-ccde359604df")
 		)
 		(instances
-			(project "LBEC020-EPM7128S_V2.0"
+			(project "LBEC020-EPM7128S"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b"
 					(reference "H4")
 					(unit 1)
@@ -13688,7 +13688,7 @@
 			(uuid "b921c6c7-5794-4a4d-ba22-b4c6866602ee")
 		)
 		(instances
-			(project "LBEC020-EPM7128S_V2.0"
+			(project "LBEC020-EPM7128S"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b"
 					(reference "#PWR06")
 					(unit 1)
@@ -13766,7 +13766,7 @@
 			(uuid "47d1be8c-88dc-4b0c-8bde-4358db195e68")
 		)
 		(instances
-			(project "LBEC020-EPM7128S_V2.0"
+			(project "LBEC020-EPM7128S"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b"
 					(reference "#PWR0112")
 					(unit 1)
@@ -13844,7 +13844,7 @@
 			(uuid "3cf54ffc-92dd-485a-85db-61d298ac0f2e")
 		)
 		(instances
-			(project "LBEC020-EPM7128S_V2.0"
+			(project "LBEC020-EPM7128S"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b"
 					(reference "#PWR08")
 					(unit 1)
@@ -13922,7 +13922,7 @@
 			(uuid "e3c77d97-8ee8-4f78-8c49-f37630607dc1")
 		)
 		(instances
-			(project "LBEC020-EPM7128S_V2.0"
+			(project "LBEC020-EPM7128S"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b"
 					(reference "#PWR0130")
 					(unit 1)
@@ -14000,7 +14000,7 @@
 			(uuid "de6a072e-73ca-4713-99a8-86803391c9a3")
 		)
 		(instances
-			(project "LBEC020-EPM7128S_V2.0"
+			(project "LBEC020-EPM7128S"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b"
 					(reference "#PWR0129")
 					(unit 1)
@@ -14078,7 +14078,7 @@
 			(uuid "5d6f70bc-b89f-4dba-a1e0-5fbb8169d8ca")
 		)
 		(instances
-			(project "LBEC020-EPM7128S_V2.0"
+			(project "LBEC020-EPM7128S"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b"
 					(reference "#PWR0118")
 					(unit 1)
@@ -14156,7 +14156,7 @@
 			(uuid "07106f5c-cf72-4778-b776-7b60bfe4e910")
 		)
 		(instances
-			(project "LBEC020-EPM7128S_V2.0"
+			(project "LBEC020-EPM7128S"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b"
 					(reference "#PWR01")
 					(unit 1)
@@ -14518,7 +14518,7 @@
 			(uuid "b846b194-282f-4411-b489-3b552fc61b6b")
 		)
 		(instances
-			(project "LBEC020-EPM7128S_V2.0"
+			(project "LBEC020-EPM7128S"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b"
 					(reference "J3")
 					(unit 1)
@@ -14597,7 +14597,7 @@
 			(uuid "79da9893-4ab8-4306-991a-9ba9415fb1a9")
 		)
 		(instances
-			(project "LBEC020-EPM7128S_V2.0"
+			(project "LBEC020-EPM7128S"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b"
 					(reference "#PWR022")
 					(unit 1)
@@ -14815,7 +14815,7 @@
 			(uuid "8244e03c-270a-40dc-9366-79d829025a1b")
 		)
 		(instances
-			(project "LBEC020-EPM7128S_V2.0"
+			(project "LBEC020-EPM7128S"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b"
 					(reference "Mother_socket_SRAM_FLASH1")
 					(unit 1)
@@ -14897,7 +14897,7 @@
 			(uuid "c510b797-4981-4caa-8e6f-291596670502")
 		)
 		(instances
-			(project "LBEC020-EPM7128S_V2.0"
+			(project "LBEC020-EPM7128S"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b"
 					(reference "J1")
 					(unit 1)
@@ -14975,7 +14975,7 @@
 			(uuid "9bbf99c8-d9f4-401e-9da7-0a0e9e9a5893")
 		)
 		(instances
-			(project "LBEC020-EPM7128S_V2.0"
+			(project "LBEC020-EPM7128S"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b"
 					(reference "#PWR0119")
 					(unit 1)
@@ -15053,7 +15053,7 @@
 			(uuid "87d13610-3753-4a89-92a9-7eeea64107fc")
 		)
 		(instances
-			(project "LBEC020-EPM7128S_V2.0"
+			(project "LBEC020-EPM7128S"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b"
 					(reference "#FLG07")
 					(unit 1)
@@ -15131,7 +15131,7 @@
 			(uuid "d2107e26-7fb0-410f-9aee-0af43cf810f0")
 		)
 		(instances
-			(project "LBEC020-EPM7128S_V2.0"
+			(project "LBEC020-EPM7128S"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b"
 					(reference "#PWR0154")
 					(unit 1)
@@ -15210,7 +15210,7 @@
 			(uuid "7cc7216f-eabb-4274-9814-910f1276ecf4")
 		)
 		(instances
-			(project "LBEC020-EPM7128S_V2.0"
+			(project "LBEC020-EPM7128S"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b"
 					(reference "H1")
 					(unit 1)
@@ -15288,7 +15288,7 @@
 			(uuid "75539193-5b11-4f0d-8f1a-1fd229caf080")
 		)
 		(instances
-			(project "LBEC020-EPM7128S_V2.0"
+			(project "LBEC020-EPM7128S"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b"
 					(reference "#PWR03")
 					(unit 1)
@@ -15323,7 +15323,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "Logic1_V2.0.kicad_sch"
+		(property "Sheetfile" "LBEC020-EMP7128S_Logic.kicad_sch"
 			(at 61.595 105.0166 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15335,7 +15335,7 @@
 			)
 		)
 		(instances
-			(project "LBEC020-EPM7128S_V2.0"
+			(project "LBEC020-EPM7128S"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b"
 					(page "3")
 				)
@@ -15369,7 +15369,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "SRAM8_FLASH_8bit_V2.0.kicad_sch"
+		(property "Sheetfile" "SRAM8_FLASH_8bit.kicad_sch"
 			(at 62.23 146.6346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15381,7 +15381,7 @@
 			)
 		)
 		(instances
-			(project "LBEC020-EPM7128S_V2.0"
+			(project "LBEC020-EPM7128S"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b"
 					(page "4")
 				)
@@ -15415,7 +15415,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "MC68020_V2.0.kicad_sch"
+		(property "Sheetfile" "MC68020.kicad_sch"
 			(at 62.23 67.2596 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15427,7 +15427,7 @@
 			)
 		)
 		(instances
-			(project "LBEC020-EPM7128S_V2.0"
+			(project "LBEC020-EPM7128S"
 				(path "/bf205f22-898d-4291-85bb-521f4c6d0b9b"
 					(page "2")
 				)
