@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "5535043-4") (type "KiCad") (uri "${KICAD_LIBS}/5535043-4.kicad_sym") (options "") (descr ""))
+)

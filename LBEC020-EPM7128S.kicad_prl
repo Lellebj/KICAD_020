@@ -34,6 +34,7 @@
       "vias",
       "footprint_text",
       "footprint_anchors",
+      "ratsnest",
       "grid",
       "footprints_front",
       "footprints_back",
@@ -64,7 +65,7 @@
     "ssh_key": ""
   },
   "meta": {
-    "filename": "LBEC020-EPM7128S_V2.0.kicad_prl",
+    "filename": "LBEC020-EPM7128S.kicad_prl",
     "version": 5
   },
   "net_inspector_panel": {
