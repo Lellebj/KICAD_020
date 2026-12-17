@@ -10389,6 +10389,30 @@
 			)
 		)
 	)
+	(global_label "*Sel_A_B"
+		(shape input)
+		(at 185.42 173.99 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8b06c274-8499-4b76-8ad3-6e489d46163a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 196.6299 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "DBus_21"
 		(shape bidirectional)
 		(at 158.75 135.89 180)
@@ -10698,6 +10722,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "*Sel_C_D"
+		(shape input)
+		(at 185.42 232.41 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "99c9ab7a-71e8-4267-8d2c-bda0591535e8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 196.8113 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
