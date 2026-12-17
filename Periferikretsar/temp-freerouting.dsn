@@ -1,0 +1,2420 @@
+(pcb "/home/lellebj/KiCads/68020s/LBEC020-EPM7128/Peiferikretsar/temp-freerouting.dsn"
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "9.0.9-9.0.9~ubuntu24.04.1")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type jumper)
+      (property
+        (index 0)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (boundary
+      (path pcb 0  237470 -168580  77470 -168580  77470 -68580  237470 -68580
+            237470 -168580)
+    )
+    (via "Via[0-1]_600:300_um")
+    (rule
+      (width 200)
+      (clearance 200)
+      (clearance 50 (type smd_smd))
+    )
+  )
+  (placement
+    (component Connector_PinHeader_2.54mm:PinHeader_2x24_P2.54mm_Horizontal
+      (place J10 73770.000000 -73660.000000 front 0.000000 (PN Conn_02x24_Odd_Even))
+    )
+    (component Button_Switch_THT:SW_CK_JS202011CQN_DPDT_Straight
+      (place SW2 210900.000000 -163160.000000 front 90.000000 (PN SWI))
+      (place SW1 202538.800000 -163025.300000 front 90.000000 (PN NMI))
+    )
+    (component "Package_DIP:DIP-48_W15.24mm"
+      (place IC550 107185.800000 -73599.200000 front 0.000000 (PN 68230))
+    )
+    (component Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+      (place C502 152058.000000 -143871.000000 front 180.000000 (PN 100nF))
+      (place C504 194984.000000 -143871.000000 front 180.000000 (PN 100nF))
+      (place C508 168060.000000 -70211.000000 front 180.000000 (PN 100nF))
+      (place C506 167552.000000 -143871.000000 front 180.000000 (PN 100nF))
+      (place C510 181649.000000 -143744.000000 front 180.000000 (PN 100nF))
+      (place C514 129365.000000 -141458.000000 front 180.000000 (PN 100nF))
+    )
+    (component Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+      (place R20 216820.000000 -100160.000000 front 180.000000 (PN 1k))
+      (place R22 216980.000000 -112160.000000 front 180.000000 (PN 1k))
+      (place R17 216820.000000 -81160.000000 front 180.000000 (PN 1k))
+      (place R19 216980.000000 -93160.000000 front 180.000000 (PN 1k))
+      (place R18 216820.000000 -87160.000000 front 180.000000 (PN 1k))
+      (place R23 216980.000000 -117160.000000 front 180.000000 (PN 1k))
+      (place R16 216820.000000 -75160.000000 front 180.000000 (PN 1k))
+      (place R21 216980.000000 -106160.000000 front 180.000000 (PN 1k))
+    )
+    (component "Crystal:Crystal_HC52-6mm_Vertical"
+      (place Y2 203200.000000 -137160.000000 front 0.000000 (PN Crystal))
+    )
+    (component Resistor_THT:R_Array_SIP9
+      (place RN1 137620.000000 -142205.000000 front -90.000000 (PN 10k))
+    )
+    (component "Package_DIP:DIP-40_W15.24mm"
+      (place IC560 152804.200000 -73543.400000 front 0.000000 (PN 68681))
+    )
+    (component Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+      (place R508 165306.000000 -127107.000000 front 180.000000 (PN 1k))
+      (place R510 165306.000000 -131171.000000 front 180.000000 (PN 1k))
+    )
+    (component Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical
+      (place J8 173990.000000 -74558.400000 front 0.000000 (PN "Flow CTRL"))
+    )
+    (component Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical
+      (place J562 145087.600000 -73685.800000 front 0.000000 (PN UART_A))
+    )
+    (component Connector_PinSocket_2.54mm:PinSocket_1x14_P2.54mm_Vertical
+      (place J634 102009.200000 -73640.000000 front 0.000000 (PN PIO68230_PortB))
+      (place J632 96954.200000 -73497.600000 front 0.000000 (PN PIO68230_PortA))
+    )
+    (component LED_THT:LED_D3.0mm
+      (place "D4-Yellow1" 221820.000000 -92810.000000 front 0.000000 (PN ~))
+      (place "D1-Red1" 221820.000000 -76160.000000 front 0.000000 (PN ~))
+      (place "D2-Green1" 221820.000000 -81710.000000 front 0.000000 (PN ~))
+      (place "D7-Blue1" 221445.000000 -111660.000000 front 0.000000 (PN ~))
+      (place "D3-Blue1" 221820.000000 -87260.000000 front 0.000000 (PN ~))
+      (place "D6-Red1" 221445.000000 -106110.000000 front 0.000000 (PN ~))
+      (place "D8-Yellow1" 221445.000000 -117210.000000 front 0.000000 (PN ~))
+      (place "D5-Green1" 221445.000000 -100560.000000 front 0.000000 (PN ~))
+    )
+    (component "Package_DIP:DIP-16_W7.62mm_LongPads"
+      (place IC7 123200.000000 -145380.000000 front 0.000000 (PN 74HC4060))
+    )
+    (component "Display:HLCP-J100"
+      (place BAR1 101200.000000 -139920.000000 front 0.000000 (PN "HLCP-J100_2"))
+    )
+    (component Capacitor_THT:CP_Radial_D8.0mm_P5.00mm
+      (place C3 198200.000000 -100330.000000 front 0.000000 (PN 1µF))
+      (place C1 198200.000000 -112160.000000 front 0.000000 (PN 0.47µF))
+    )
+    (component "Package_DIP:DIP-14_W7.62mm_LongPads"
+      (place IC530 175603.400000 -147041.000000 front 0.000000 (PN HC05))
+      (place IC240 188375.000000 -148535.000000 front 0.000000 (PN HC74))
+      (place IC250 145580.000000 -147460.000000 front 0.000000 (PN HC74))
+      (place IC520 161580.000000 -149080.000000 front 0.000000 (PN 74HC14))
+    )
+    (component Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal::1
+      (place R13 216580.000000 -125160.000000 front 0.000000 (PN 1M))
+      (place R12 196850.000000 -87630.000000 front 0.000000 (PN 1M))
+      (place R506 199580.000000 -130160.000000 front 0.000000 (PN 1M))
+      (place R11 196850.000000 -92710.000000 front 0.000000 (PN 1M))
+    )
+    (component Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal::1
+      (place R524 201930.000000 -82550.000000 front 90.000000 (PN 1k))
+      (place R522 197880.000000 -82550.000000 front 90.000000 (PN 1k))
+    )
+    (component Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical
+      (place J1 135200.000000 -75840.000000 front 0.000000 (PN Clock_Divider))
+    )
+    (component Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical
+      (place J564 144986.000000 -107300.000000 front 0.000000 (PN UART_B))
+      (place J6 173634.400000 -100060.000000 front 0.000000 (PN USB_SD_CH376S_connector))
+    )
+    (component Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Vertical
+      (place J4 220660.000000 -144540.000000 front 0.000000 (PN EXT_LED))
+    )
+    (component Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal::2
+      (place R518 183200.000000 -127160.000000 front 0.000000 (PN 1k))
+      (place R520 183200.000000 -131210.000000 front 0.000000 (PN 1k))
+    )
+    (component Button_Switch_THT:SW_PUSH_6mm
+      (place Reset1 218700.000000 -164160.000000 front 90.000000 (PN Reset1))
+    )
+    (component Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm
+      (place C4 202500.000000 -144160.000000 front 0.000000 (PN 22pF))
+      (place C5 202500.000000 -148210.000000 front 0.000000 (PN 22pF))
+    )
+    (component Resistor_THT:R_Array_SIP11
+      (place RN103 95200.000000 -137760.000000 front -90.000000 (PN R_200Ohm))
+    )
+    (component "Package_DIP:DIP-8_W7.62mm"
+      (place IC510 216400.000000 -131360.000000 front 0.000000 (PN LM555))
+    )
+    (component Capacitor_THT:C_Disc_D7.5mm_W5.0mm_P5.00mm
+      (place C2 199700.000000 -123160.000000 front 0.000000 (PN 10nF))
+    )
+    (component Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm::1
+      (place C512 114419.000000 -135235.000000 front 0.000000 (PN 100nF))
+    )
+    (component Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical
+      (place J7 185445.000000 -74960.000000 front 0.000000 (PN "UART select/FTDI/R.PI."))
+    )
+  )
+  (library
+    (image Connector_PinHeader_2.54mm:PinHeader_2x24_P2.54mm_Horizontal
+      (outline (path signal 120  12590 1270  11320 1270))
+      (outline (path signal 120  12590 0  12590 1270))
+      (outline (path signal 120  10242.6 -2110  9857.36 -2110))
+      (outline (path signal 120  10242.6 -2970  9857.36 -2970))
+      (outline (path signal 120  10242.6 -4650  9857.36 -4650))
+      (outline (path signal 120  10242.6 -5510  9857.36 -5510))
+      (outline (path signal 120  10242.6 -7190  9857.36 -7190))
+      (outline (path signal 120  10242.6 -8050  9857.36 -8050))
+      (outline (path signal 120  10242.6 -9730  9857.36 -9730))
+      (outline (path signal 120  10242.6 -10590  9857.36 -10590))
+      (outline (path signal 120  10242.6 -12270  9857.36 -12270))
+      (outline (path signal 120  10242.6 -13130  9857.36 -13130))
+      (outline (path signal 120  10242.6 -14810  9857.36 -14810))
+      (outline (path signal 120  10242.6 -15670  9857.36 -15670))
+      (outline (path signal 120  10242.6 -17350  9857.36 -17350))
+      (outline (path signal 120  10242.6 -18210  9857.36 -18210))
+      (outline (path signal 120  10242.6 -19890  9857.36 -19890))
+      (outline (path signal 120  10242.6 -20750  9857.36 -20750))
+      (outline (path signal 120  10242.6 -22430  9857.36 -22430))
+      (outline (path signal 120  10242.6 -23290  9857.36 -23290))
+      (outline (path signal 120  10242.6 -24970  9857.36 -24970))
+      (outline (path signal 120  10242.6 -25830  9857.36 -25830))
+      (outline (path signal 120  10242.6 -27510  9857.36 -27510))
+      (outline (path signal 120  10242.6 -28370  9857.36 -28370))
+      (outline (path signal 120  10242.6 -30050  9857.36 -30050))
+      (outline (path signal 120  10242.6 -30910  9857.36 -30910))
+      (outline (path signal 120  10242.6 -32590  9857.36 -32590))
+      (outline (path signal 120  10242.6 -33450  9857.36 -33450))
+      (outline (path signal 120  10242.6 -35130  9857.36 -35130))
+      (outline (path signal 120  10242.6 -35990  9857.36 -35990))
+      (outline (path signal 120  10242.6 -37670  9857.36 -37670))
+      (outline (path signal 120  10242.6 -38530  9857.36 -38530))
+      (outline (path signal 120  10242.6 -40210  9857.36 -40210))
+      (outline (path signal 120  10242.6 -41070  9857.36 -41070))
+      (outline (path signal 120  10242.6 -42750  9857.36 -42750))
+      (outline (path signal 120  10242.6 -43610  9857.36 -43610))
+      (outline (path signal 120  10242.6 -45290  9857.36 -45290))
+      (outline (path signal 120  10242.6 -46150  9857.36 -46150))
+      (outline (path signal 120  10242.6 -47830  9857.36 -47830))
+      (outline (path signal 120  10242.6 -48690  9857.36 -48690))
+      (outline (path signal 120  10242.6 -50370  9857.36 -50370))
+      (outline (path signal 120  10242.6 -51230  9857.36 -51230))
+      (outline (path signal 120  10242.6 -52910  9857.36 -52910))
+      (outline (path signal 120  10242.6 -53770  9857.36 -53770))
+      (outline (path signal 120  10242.6 -55450  9857.36 -55450))
+      (outline (path signal 120  10242.6 -56310  9857.36 -56310))
+      (outline (path signal 120  10242.6 -57990  9857.36 -57990))
+      (outline (path signal 120  10242.6 -58850  9857.36 -58850))
+      (outline (path signal 120  10160 430  9857.36 430))
+      (outline (path signal 120  10160 -430  9857.36 -430))
+      (outline (path signal 120  7702.64 430  7390 430))
+      (outline (path signal 120  7702.64 -430  7390 -430))
+      (outline (path signal 120  7702.64 -2110  7390 -2110))
+      (outline (path signal 120  7702.64 -2970  7390 -2970))
+      (outline (path signal 120  7702.64 -4650  7390 -4650))
+      (outline (path signal 120  7702.64 -5510  7390 -5510))
+      (outline (path signal 120  7702.64 -7190  7390 -7190))
+      (outline (path signal 120  7702.64 -8050  7390 -8050))
+      (outline (path signal 120  7702.64 -9730  7390 -9730))
+      (outline (path signal 120  7702.64 -10590  7390 -10590))
+      (outline (path signal 120  7702.64 -12270  7390 -12270))
+      (outline (path signal 120  7702.64 -13130  7390 -13130))
+      (outline (path signal 120  7702.64 -14810  7390 -14810))
+      (outline (path signal 120  7702.64 -15670  7390 -15670))
+      (outline (path signal 120  7702.64 -17350  7390 -17350))
+      (outline (path signal 120  7702.64 -18210  7390 -18210))
+      (outline (path signal 120  7702.64 -19890  7390 -19890))
+      (outline (path signal 120  7702.64 -20750  7390 -20750))
+      (outline (path signal 120  7702.64 -22430  7390 -22430))
+      (outline (path signal 120  7702.64 -23290  7390 -23290))
+      (outline (path signal 120  7702.64 -24970  7390 -24970))
+      (outline (path signal 120  7702.64 -25830  7390 -25830))
+      (outline (path signal 120  7702.64 -27510  7390 -27510))
+      (outline (path signal 120  7702.64 -28370  7390 -28370))
+      (outline (path signal 120  7702.64 -30050  7390 -30050))
+      (outline (path signal 120  7702.64 -30910  7390 -30910))
+      (outline (path signal 120  7702.64 -32590  7390 -32590))
+      (outline (path signal 120  7702.64 -33450  7390 -33450))
+      (outline (path signal 120  7702.64 -35130  7390 -35130))
+      (outline (path signal 120  7702.64 -35990  7390 -35990))
+      (outline (path signal 120  7702.64 -37670  7390 -37670))
+      (outline (path signal 120  7702.64 -38530  7390 -38530))
+      (outline (path signal 120  7702.64 -40210  7390 -40210))
+      (outline (path signal 120  7702.64 -41070  7390 -41070))
+      (outline (path signal 120  7702.64 -42750  7390 -42750))
+      (outline (path signal 120  7702.64 -43610  7390 -43610))
+      (outline (path signal 120  7702.64 -45290  7390 -45290))
+      (outline (path signal 120  7702.64 -46150  7390 -46150))
+      (outline (path signal 120  7702.64 -47830  7390 -47830))
+      (outline (path signal 120  7702.64 -48690  7390 -48690))
+      (outline (path signal 120  7702.64 -50370  7390 -50370))
+      (outline (path signal 120  7702.64 -51230  7390 -51230))
+      (outline (path signal 120  7702.64 -52910  7390 -52910))
+      (outline (path signal 120  7702.64 -53770  7390 -53770))
+      (outline (path signal 120  7702.64 -55450  7390 -55450))
+      (outline (path signal 120  7702.64 -56310  7390 -56310))
+      (outline (path signal 120  7702.64 -57990  7390 -57990))
+      (outline (path signal 120  7702.64 -58850  7390 -58850))
+      (outline (path signal 120  7390 -1270  4630 -1270))
+      (outline (path signal 120  7390 -3810  4630 -3810))
+      (outline (path signal 120  7390 -6350  4630 -6350))
+      (outline (path signal 120  7390 -8890  4630 -8890))
+      (outline (path signal 120  7390 -11430  4630 -11430))
+      (outline (path signal 120  7390 -13970  4630 -13970))
+      (outline (path signal 120  7390 -16510  4630 -16510))
+      (outline (path signal 120  7390 -19050  4630 -19050))
+      (outline (path signal 120  7390 -21590  4630 -21590))
+      (outline (path signal 120  7390 -24130  4630 -24130))
+      (outline (path signal 120  7390 -26670  4630 -26670))
+      (outline (path signal 120  7390 -29210  4630 -29210))
+      (outline (path signal 120  7390 -31750  4630 -31750))
+      (outline (path signal 120  7390 -34290  4630 -34290))
+      (outline (path signal 120  7390 -36830  4630 -36830))
+      (outline (path signal 120  7390 -39370  4630 -39370))
+      (outline (path signal 120  7390 -41910  4630 -41910))
+      (outline (path signal 120  7390 -44450  4630 -44450))
+      (outline (path signal 120  7390 -46990  4630 -46990))
+      (outline (path signal 120  7390 -49530  4630 -49530))
+      (outline (path signal 120  7390 -52070  4630 -52070))
+      (outline (path signal 120  7390 -54610  4630 -54610))
+      (outline (path signal 120  7390 -57150  4630 -57150))
+      (outline (path signal 120  4630 -2110  -1370 -2110))
+      (outline (path signal 120  4630 -4650  -1370 -4650))
+      (outline (path signal 120  4630 -7190  -1370 -7190))
+      (outline (path signal 120  4630 -9730  -1370 -9730))
+      (outline (path signal 120  4630 -12270  -1370 -12270))
+      (outline (path signal 120  4630 -14810  -1370 -14810))
+      (outline (path signal 120  4630 -17350  -1370 -17350))
+      (outline (path signal 120  4630 -19890  -1370 -19890))
+      (outline (path signal 120  4630 -22430  -1370 -22430))
+      (outline (path signal 120  4630 -24970  -1370 -24970))
+      (outline (path signal 120  4630 -27510  -1370 -27510))
+      (outline (path signal 120  4630 -30050  -1370 -30050))
+      (outline (path signal 120  4630 -32590  -1370 -32590))
+      (outline (path signal 120  4630 -35130  -1370 -35130))
+      (outline (path signal 120  4630 -37670  -1370 -37670))
+      (outline (path signal 120  4630 -40210  -1370 -40210))
+      (outline (path signal 120  4630 -42750  -1370 -42750))
+      (outline (path signal 120  4630 -45290  -1370 -45290))
+      (outline (path signal 120  4630 -47830  -1370 -47830))
+      (outline (path signal 120  4630 -50370  -1370 -50370))
+      (outline (path signal 120  4630 -52910  -1370 -52910))
+      (outline (path signal 120  4630 -55450  -1370 -55450))
+      (outline (path signal 120  4630 -57990  -1370 -57990))
+      (outline (path signal 120  -1370 -2110  -1370 -2970))
+      (outline (path signal 120  -1370 -2970  4630 -2970))
+      (outline (path signal 120  -1370 -4650  -1370 -5510))
+      (outline (path signal 120  -1370 -5510  4630 -5510))
+      (outline (path signal 120  -1370 -7190  -1370 -8050))
+      (outline (path signal 120  -1370 -8050  4630 -8050))
+      (outline (path signal 120  -1370 -9730  -1370 -10590))
+      (outline (path signal 120  -1370 -10590  4630 -10590))
+      (outline (path signal 120  -1370 -12270  -1370 -13130))
+      (outline (path signal 120  -1370 -13130  4630 -13130))
+      (outline (path signal 120  -1370 -14810  -1370 -15670))
+      (outline (path signal 120  -1370 -15670  4630 -15670))
+      (outline (path signal 120  -1370 -17350  -1370 -18210))
+      (outline (path signal 120  -1370 -18210  4630 -18210))
+      (outline (path signal 120  -1370 -19890  -1370 -20750))
+      (outline (path signal 120  -1370 -20750  4630 -20750))
+      (outline (path signal 120  -1370 -22430  -1370 -23290))
+      (outline (path signal 120  -1370 -23290  4630 -23290))
+      (outline (path signal 120  -1370 -24970  -1370 -25830))
+      (outline (path signal 120  -1370 -25830  4630 -25830))
+      (outline (path signal 120  -1370 -27510  -1370 -28370))
+      (outline (path signal 120  -1370 -28370  4630 -28370))
+      (outline (path signal 120  -1370 -30050  -1370 -30910))
+      (outline (path signal 120  -1370 -30910  4630 -30910))
+      (outline (path signal 120  -1370 -32590  -1370 -33450))
+      (outline (path signal 120  -1370 -33450  4630 -33450))
+      (outline (path signal 120  -1370 -35130  -1370 -35990))
+      (outline (path signal 120  -1370 -35990  4630 -35990))
+      (outline (path signal 120  -1370 -37670  -1370 -38530))
+      (outline (path signal 120  -1370 -38530  4630 -38530))
+      (outline (path signal 120  -1370 -40210  -1370 -41070))
+      (outline (path signal 120  -1370 -41070  4630 -41070))
+      (outline (path signal 120  -1370 -42750  -1370 -43610))
+      (outline (path signal 120  -1370 -43610  4630 -43610))
+      (outline (path signal 120  -1370 -45290  -1370 -46150))
+      (outline (path signal 120  -1370 -46150  4630 -46150))
+      (outline (path signal 120  -1370 -47830  -1370 -48690))
+      (outline (path signal 120  -1370 -48690  4630 -48690))
+      (outline (path signal 120  -1370 -50370  -1370 -51230))
+      (outline (path signal 120  -1370 -51230  4630 -51230))
+      (outline (path signal 120  -1370 -52910  -1370 -53770))
+      (outline (path signal 120  -1370 -53770  4630 -53770))
+      (outline (path signal 120  -1370 -55450  -1370 -56310))
+      (outline (path signal 120  -1370 -56310  4630 -56310))
+      (outline (path signal 120  -1370 -57990  -1370 -58850))
+      (outline (path signal 120  -1370 -58850  4630 -58850))
+      (outline (path signal 120  7390 1380  4630 1380  4630 -59800  7390 -59800  7390 1380))
+      (outline (path signal 120  4630 430  -1370 430  -1370 -430  4630 -430  4630 430))
+      (outline (path signal 50  13090 1770  -1770 1770  -1770 -60190  13090 -60190  13090 1770))
+      (outline (path signal 100  11640 320  11640 -320))
+      (outline (path signal 100  11640 320  7280 320))
+      (outline (path signal 100  11640 -320  7280 -320))
+      (outline (path signal 100  11640 -2220  11640 -2860))
+      (outline (path signal 100  11640 -2220  7280 -2220))
+      (outline (path signal 100  11640 -2860  7280 -2860))
+      (outline (path signal 100  11640 -4760  11640 -5400))
+      (outline (path signal 100  11640 -4760  7280 -4760))
+      (outline (path signal 100  11640 -5400  7280 -5400))
+      (outline (path signal 100  11640 -7300  11640 -7940))
+      (outline (path signal 100  11640 -7300  7280 -7300))
+      (outline (path signal 100  11640 -7940  7280 -7940))
+      (outline (path signal 100  11640 -9840  11640 -10480))
+      (outline (path signal 100  11640 -9840  7280 -9840))
+      (outline (path signal 100  11640 -10480  7280 -10480))
+      (outline (path signal 100  11640 -12380  11640 -13020))
+      (outline (path signal 100  11640 -12380  7280 -12380))
+      (outline (path signal 100  11640 -13020  7280 -13020))
+      (outline (path signal 100  11640 -14920  11640 -15560))
+      (outline (path signal 100  11640 -14920  7280 -14920))
+      (outline (path signal 100  11640 -15560  7280 -15560))
+      (outline (path signal 100  11640 -17460  11640 -18100))
+      (outline (path signal 100  11640 -17460  7280 -17460))
+      (outline (path signal 100  11640 -18100  7280 -18100))
+      (outline (path signal 100  11640 -20000  11640 -20640))
+      (outline (path signal 100  11640 -20000  7280 -20000))
+      (outline (path signal 100  11640 -20640  7280 -20640))
+      (outline (path signal 100  11640 -22540  11640 -23180))
+      (outline (path signal 100  11640 -22540  7280 -22540))
+      (outline (path signal 100  11640 -23180  7280 -23180))
+      (outline (path signal 100  11640 -25080  11640 -25720))
+      (outline (path signal 100  11640 -25080  7280 -25080))
+      (outline (path signal 100  11640 -25720  7280 -25720))
+      (outline (path signal 100  11640 -27620  11640 -28260))
+      (outline (path signal 100  11640 -27620  7280 -27620))
+      (outline (path signal 100  11640 -28260  7280 -28260))
+      (outline (path signal 100  11640 -30160  11640 -30800))
+      (outline (path signal 100  11640 -30160  7280 -30160))
+      (outline (path signal 100  11640 -30800  7280 -30800))
+      (outline (path signal 100  11640 -32700  11640 -33340))
+      (outline (path signal 100  11640 -32700  7280 -32700))
+      (outline (path signal 100  11640 -33340  7280 -33340))
+      (outline (path signal 100  11640 -35240  11640 -35880))
+      (outline (path signal 100  11640 -35240  7280 -35240))
+      (outline (path signal 100  11640 -35880  7280 -35880))
+      (outline (path signal 100  11640 -37780  11640 -38420))
+      (outline (path signal 100  11640 -37780  7280 -37780))
+      (outline (path signal 100  11640 -38420  7280 -38420))
+      (outline (path signal 100  11640 -40320  11640 -40960))
+      (outline (path signal 100  11640 -40320  7280 -40320))
+      (outline (path signal 100  11640 -40960  7280 -40960))
+      (outline (path signal 100  11640 -42860  11640 -43500))
+      (outline (path signal 100  11640 -42860  7280 -42860))
+      (outline (path signal 100  11640 -43500  7280 -43500))
+      (outline (path signal 100  11640 -45400  11640 -46040))
+      (outline (path signal 100  11640 -45400  7280 -45400))
+      (outline (path signal 100  11640 -46040  7280 -46040))
+      (outline (path signal 100  11640 -47940  11640 -48580))
+      (outline (path signal 100  11640 -47940  7280 -47940))
+      (outline (path signal 100  11640 -48580  7280 -48580))
+      (outline (path signal 100  11640 -50480  11640 -51120))
+      (outline (path signal 100  11640 -50480  7280 -50480))
+      (outline (path signal 100  11640 -51120  7280 -51120))
+      (outline (path signal 100  11640 -53020  11640 -53660))
+      (outline (path signal 100  11640 -53020  7280 -53020))
+      (outline (path signal 100  11640 -53660  7280 -53660))
+      (outline (path signal 100  11640 -55560  11640 -56200))
+      (outline (path signal 100  11640 -55560  7280 -55560))
+      (outline (path signal 100  11640 -56200  7280 -56200))
+      (outline (path signal 100  11640 -58100  11640 -58740))
+      (outline (path signal 100  11640 -58100  7280 -58100))
+      (outline (path signal 100  11640 -58740  7280 -58740))
+      (outline (path signal 100  7280 635  6645 1270))
+      (outline (path signal 100  7280 -59690  7280 635))
+      (outline (path signal 100  6645 1270  4740 1270))
+      (outline (path signal 100  4740 1270  4740 -59690))
+      (outline (path signal 100  4740 320  -1260 320))
+      (outline (path signal 100  4740 -320  -1260 -320))
+      (outline (path signal 100  4740 -2220  -1260 -2220))
+      (outline (path signal 100  4740 -2860  -1260 -2860))
+      (outline (path signal 100  4740 -4760  -1260 -4760))
+      (outline (path signal 100  4740 -5400  -1260 -5400))
+      (outline (path signal 100  4740 -7300  -1260 -7300))
+      (outline (path signal 100  4740 -7940  -1260 -7940))
+      (outline (path signal 100  4740 -9840  -1260 -9840))
+      (outline (path signal 100  4740 -10480  -1260 -10480))
+      (outline (path signal 100  4740 -12380  -1260 -12380))
+      (outline (path signal 100  4740 -13020  -1260 -13020))
+      (outline (path signal 100  4740 -14920  -1260 -14920))
+      (outline (path signal 100  4740 -15560  -1260 -15560))
+      (outline (path signal 100  4740 -17460  -1260 -17460))
+      (outline (path signal 100  4740 -18100  -1260 -18100))
+      (outline (path signal 100  4740 -20000  -1260 -20000))
+      (outline (path signal 100  4740 -20640  -1260 -20640))
+      (outline (path signal 100  4740 -22540  -1260 -22540))
+      (outline (path signal 100  4740 -23180  -1260 -23180))
+      (outline (path signal 100  4740 -25080  -1260 -25080))
+      (outline (path signal 100  4740 -25720  -1260 -25720))
+      (outline (path signal 100  4740 -27620  -1260 -27620))
+      (outline (path signal 100  4740 -28260  -1260 -28260))
+      (outline (path signal 100  4740 -30160  -1260 -30160))
+      (outline (path signal 100  4740 -30800  -1260 -30800))
+      (outline (path signal 100  4740 -32700  -1260 -32700))
+      (outline (path signal 100  4740 -33340  -1260 -33340))
+      (outline (path signal 100  4740 -35240  -1260 -35240))
+      (outline (path signal 100  4740 -35880  -1260 -35880))
+      (outline (path signal 100  4740 -37780  -1260 -37780))
+      (outline (path signal 100  4740 -38420  -1260 -38420))
+      (outline (path signal 100  4740 -40320  -1260 -40320))
+      (outline (path signal 100  4740 -40960  -1260 -40960))
+      (outline (path signal 100  4740 -42860  -1260 -42860))
+      (outline (path signal 100  4740 -43500  -1260 -43500))
+      (outline (path signal 100  4740 -45400  -1260 -45400))
+      (outline (path signal 100  4740 -46040  -1260 -46040))
+      (outline (path signal 100  4740 -47940  -1260 -47940))
+      (outline (path signal 100  4740 -48580  -1260 -48580))
+      (outline (path signal 100  4740 -50480  -1260 -50480))
+      (outline (path signal 100  4740 -51120  -1260 -51120))
+      (outline (path signal 100  4740 -53020  -1260 -53020))
+      (outline (path signal 100  4740 -53660  -1260 -53660))
+      (outline (path signal 100  4740 -55560  -1260 -55560))
+      (outline (path signal 100  4740 -56200  -1260 -56200))
+      (outline (path signal 100  4740 -58100  -1260 -58100))
+      (outline (path signal 100  4740 -58740  -1260 -58740))
+      (outline (path signal 100  4740 -59690  7280 -59690))
+      (outline (path signal 100  -1260 320  -1260 -320))
+      (outline (path signal 100  -1260 -2220  -1260 -2860))
+      (outline (path signal 100  -1260 -4760  -1260 -5400))
+      (outline (path signal 100  -1260 -7300  -1260 -7940))
+      (outline (path signal 100  -1260 -9840  -1260 -10480))
+      (outline (path signal 100  -1260 -12380  -1260 -13020))
+      (outline (path signal 100  -1260 -14920  -1260 -15560))
+      (outline (path signal 100  -1260 -17460  -1260 -18100))
+      (outline (path signal 100  -1260 -20000  -1260 -20640))
+      (outline (path signal 100  -1260 -22540  -1260 -23180))
+      (outline (path signal 100  -1260 -25080  -1260 -25720))
+      (outline (path signal 100  -1260 -27620  -1260 -28260))
+      (outline (path signal 100  -1260 -30160  -1260 -30800))
+      (outline (path signal 100  -1260 -32700  -1260 -33340))
+      (outline (path signal 100  -1260 -35240  -1260 -35880))
+      (outline (path signal 100  -1260 -37780  -1260 -38420))
+      (outline (path signal 100  -1260 -40320  -1260 -40960))
+      (outline (path signal 100  -1260 -42860  -1260 -43500))
+      (outline (path signal 100  -1260 -45400  -1260 -46040))
+      (outline (path signal 100  -1260 -47940  -1260 -48580))
+      (outline (path signal 100  -1260 -50480  -1260 -51120))
+      (outline (path signal 100  -1260 -53020  -1260 -53660))
+      (outline (path signal 100  -1260 -55560  -1260 -56200))
+      (outline (path signal 100  -1260 -58100  -1260 -58740))
+      (pin Rect[A]Pad_1700.000000x1700.000000_um 1 11320 0)
+      (pin Round[A]Pad_1700.000000_um 2 8780 0)
+      (pin Round[A]Pad_1700.000000_um 3 11320 -2540)
+      (pin Round[A]Pad_1700.000000_um 4 8780 -2540)
+      (pin Round[A]Pad_1700.000000_um 5 11320 -5080)
+      (pin Round[A]Pad_1700.000000_um 6 8780 -5080)
+      (pin Round[A]Pad_1700.000000_um 7 11320 -7620)
+      (pin Round[A]Pad_1700.000000_um 8 8780 -7620)
+      (pin Round[A]Pad_1700.000000_um 9 11320 -10160)
+      (pin Round[A]Pad_1700.000000_um 10 8780 -10160)
+      (pin Round[A]Pad_1700.000000_um 11 11320 -12700)
+      (pin Round[A]Pad_1700.000000_um 12 8780 -12700)
+      (pin Round[A]Pad_1700.000000_um 13 11320 -15240)
+      (pin Round[A]Pad_1700.000000_um 14 8780 -15240)
+      (pin Round[A]Pad_1700.000000_um 15 11320 -17780)
+      (pin Round[A]Pad_1700.000000_um 16 8780 -17780)
+      (pin Round[A]Pad_1700.000000_um 17 11320 -20320)
+      (pin Round[A]Pad_1700.000000_um 18 8780 -20320)
+      (pin Round[A]Pad_1700.000000_um 19 11320 -22860)
+      (pin Round[A]Pad_1700.000000_um 20 8780 -22860)
+      (pin Round[A]Pad_1700.000000_um 21 11320 -25400)
+      (pin Round[A]Pad_1700.000000_um 22 8780 -25400)
+      (pin Round[A]Pad_1700.000000_um 23 11320 -27940)
+      (pin Round[A]Pad_1700.000000_um 24 8780 -27940)
+      (pin Round[A]Pad_1700.000000_um 25 11320 -30480)
+      (pin Round[A]Pad_1700.000000_um 26 8780 -30480)
+      (pin Round[A]Pad_1700.000000_um 27 11320 -33020)
+      (pin Round[A]Pad_1700.000000_um 28 8780 -33020)
+      (pin Round[A]Pad_1700.000000_um 29 11320 -35560)
+      (pin Round[A]Pad_1700.000000_um 30 8780 -35560)
+      (pin Round[A]Pad_1700.000000_um 31 11320 -38100)
+      (pin Round[A]Pad_1700.000000_um 32 8780 -38100)
+      (pin Round[A]Pad_1700.000000_um 33 11320 -40640)
+      (pin Round[A]Pad_1700.000000_um 34 8780 -40640)
+      (pin Round[A]Pad_1700.000000_um 35 11320 -43180)
+      (pin Round[A]Pad_1700.000000_um 36 8780 -43180)
+      (pin Round[A]Pad_1700.000000_um 37 11320 -45720)
+      (pin Round[A]Pad_1700.000000_um 38 8780 -45720)
+      (pin Round[A]Pad_1700.000000_um 39 11320 -48260)
+      (pin Round[A]Pad_1700.000000_um 40 8780 -48260)
+      (pin Round[A]Pad_1700.000000_um 41 11320 -50800)
+      (pin Round[A]Pad_1700.000000_um 42 8780 -50800)
+      (pin Round[A]Pad_1700.000000_um 43 11320 -53340)
+      (pin Round[A]Pad_1700.000000_um 44 8780 -53340)
+      (pin Round[A]Pad_1700.000000_um 45 11320 -55880)
+      (pin Round[A]Pad_1700.000000_um 46 8780 -55880)
+      (pin Round[A]Pad_1700.000000_um 47 11320 -58420)
+      (pin Round[A]Pad_1700.000000_um 48 8780 -58420)
+    )
+    (image Button_Switch_THT:SW_CK_JS202011CQN_DPDT_Straight
+      (outline (path signal 120  -2100 450  -2100 -3750))
+      (outline (path signal 120  -2100 -3750  -900 -3750))
+      (outline (path signal 120  -1750 450  -2100 450))
+      (outline (path signal 120  5900 450  7100 450))
+      (outline (path signal 120  7100 450  7100 -3750))
+      (outline (path signal 120  7100 -3750  5900 -3750))
+      (outline (path signal 50  -2250 950  7250 950))
+      (outline (path signal 50  -2250 -4250  -2250 950))
+      (outline (path signal 50  7250 950  7250 -4250))
+      (outline (path signal 50  7250 -4250  -2250 -4250))
+      (outline (path signal 100  -2000 -3650  -2000 -650))
+      (outline (path signal 100  -1000 350  -2000 -650))
+      (outline (path signal 100  -1000 350  7000 350))
+      (outline (path signal 100  7000 350  7000 -3650))
+      (outline (path signal 100  7000 -3650  -2000 -3650))
+      (pin RoundRect[A]Pad_1400.000000x1400.000000_250.951000_um_0.000000_0 1 0 0)
+      (pin Round[A]Pad_1400.000000_um 2 2500 0)
+      (pin Round[A]Pad_1400.000000_um 3 5000 0)
+      (pin Round[A]Pad_1400.000000_um 4 5000 -3300)
+      (pin Round[A]Pad_1400.000000_um 5 2500 -3300)
+      (pin Round[A]Pad_1400.000000_um 6 0 -3300)
+    )
+    (image "Package_DIP:DIP-48_W15.24mm"
+      (outline (path signal 120  1160 1330  1160 -59750))
+      (outline (path signal 120  1160 -59750  14080 -59750))
+      (outline (path signal 120  6620 1330  1160 1330))
+      (outline (path signal 120  14080 1330  8620 1330))
+      (outline (path signal 120  14080 -59750  14080 1330))
+      (outline (polygon signal 0  8560 1330  8571.46 1365.27  8601.46 1387.06  8638.54 1387.06
+            8668.54 1365.27  8680 1330  8661.95 1135.23  8608.42 947.084
+            8521.23 771.982  8403.35 615.883  8258.79 484.102  8092.48 381.127
+            7910.08 310.465  7717.8 274.522  7522.2 274.522  7329.92 310.465
+            7147.52 381.127  6981.21 484.102  6836.65 615.883  6718.77 771.982
+            6631.58 947.084  6578.05 1135.23  6560 1330  6571.46 1365.27
+            6601.46 1387.06  6638.54 1387.06  6668.54 1365.27  6680 1330
+            6680 1237.42  6716.12 1055.81  6786.98 884.743  6889.85 730.785
+            7020.78 599.855  7174.74 496.983  7345.81 426.124  7527.42 390
+            7712.58 390  7894.19 426.124  8065.26 496.983  8219.22 599.855
+            8350.15 730.785  8453.02 884.743  8523.88 1055.81  8560 1237.42
+            8560 1330))
+      (outline (path signal 50  -1050 1550  -1050 -59950))
+      (outline (path signal 50  -1050 -59950  16300 -59950))
+      (outline (path signal 50  16300 1550  -1050 1550))
+      (outline (path signal 50  16300 -59950  16300 1550))
+      (outline (path signal 100  255 270  1255 1270))
+      (outline (path signal 100  255 -59690  255 270))
+      (outline (path signal 100  1255 1270  14985 1270))
+      (outline (path signal 100  14985 1270  14985 -59690))
+      (outline (path signal 100  14985 -59690  255 -59690))
+      (pin Rect[A]Pad_1600.000000x1600.000000_um 1 0 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 2 0 -2540)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 3 0 -5080)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 4 0 -7620)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 5 0 -10160)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 6 0 -12700)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 7 0 -15240)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 8 0 -17780)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 9 0 -20320)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 10 0 -22860)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 11 0 -25400)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 12 0 -27940)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 13 0 -30480)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 14 0 -33020)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 15 0 -35560)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 16 0 -38100)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 17 0 -40640)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 18 0 -43180)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 19 0 -45720)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 20 0 -48260)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 21 0 -50800)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 22 0 -53340)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 23 0 -55880)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 24 0 -58420)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 25 15240 -58420)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 26 15240 -55880)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 27 15240 -53340)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 28 15240 -50800)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 29 15240 -48260)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 30 15240 -45720)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 31 15240 -43180)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 32 15240 -40640)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 33 15240 -38100)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 34 15240 -35560)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 35 15240 -33020)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 36 15240 -30480)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 37 15240 -27940)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 38 15240 -25400)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 39 15240 -22860)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 40 15240 -20320)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 41 15240 -17780)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 42 15240 -15240)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 43 15240 -12700)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 44 15240 -10160)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 45 15240 -7620)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 46 15240 -5080)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 47 15240 -2540)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 48 15240 0)
+    )
+    (image Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+      (outline (path signal 120  5620 -925  5620 -1370))
+      (outline (path signal 120  5620 1370  5620 925))
+      (outline (path signal 120  -620 -1370  5620 -1370))
+      (outline (path signal 120  -620 -925  -620 -1370))
+      (outline (path signal 120  -620 1370  5620 1370))
+      (outline (path signal 120  -620 1370  -620 925))
+      (outline (path signal 50  6050 -1500  6050 1500))
+      (outline (path signal 50  6050 1500  -1050 1500))
+      (outline (path signal 50  -1050 -1500  6050 -1500))
+      (outline (path signal 50  -1050 1500  -1050 -1500))
+      (outline (path signal 100  5500 -1250  5500 1250))
+      (outline (path signal 100  5500 1250  -500 1250))
+      (outline (path signal 100  -500 -1250  5500 -1250))
+      (outline (path signal 100  -500 1250  -500 -1250))
+      (pin Round[A]Pad_1600.000000_um 1 0 0)
+      (pin Round[A]Pad_1600.000000_um 2 5000 0)
+    )
+    (image Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+      (outline (path signal 120  6680 0  5730 0))
+      (outline (path signal 120  5730 -920  5730 920))
+      (outline (path signal 120  5730 920  1890 920))
+      (outline (path signal 120  1890 -920  5730 -920))
+      (outline (path signal 120  1890 920  1890 -920))
+      (outline (path signal 120  940 0  1890 0))
+      (outline (path signal 50  8570 -1050  8570 1050))
+      (outline (path signal 50  8570 1050  -950 1050))
+      (outline (path signal 50  -950 -1050  8570 -1050))
+      (outline (path signal 50  -950 1050  -950 -1050))
+      (outline (path signal 100  7620 0  5610 0))
+      (outline (path signal 100  5610 -800  5610 800))
+      (outline (path signal 100  5610 800  2010 800))
+      (outline (path signal 100  2010 -800  5610 -800))
+      (outline (path signal 100  2010 800  2010 -800))
+      (outline (path signal 100  0 0  2010 0))
+      (pin Round[A]Pad_1400.000000_um 1 0 0)
+      (pin Oval[A]Pad_1400.000000x1400.000000_um 2 7620 0)
+    )
+    (image "Crystal:Crystal_HC52-6mm_Vertical"
+      (outline (path signal 120  -450 1850  4250 1850))
+      (outline (path signal 120  -450 -1850  4250 -1850))
+      (outline (polygon signal 0  -450 -1790  -414.733 -1801.46  -392.937 -1831.46  -392.937 -1868.54
+            -414.733 -1898.54  -450 -1910  -710.078 -1892.21  -965.312 -1839.17
+            -1210.95 -1751.87  -1442.4 -1631.94  -1655.38 -1481.61  -1845.9 -1303.68
+            -2010.41 -1101.46  -2145.86 -878.724  -2249.72 -639.62  -2320.05 -388.601
+            -2355.55 -130.343  -2355.55 130.343  -2320.05 388.601  -2249.72 639.62
+            -2145.86 878.724  -2010.41 1101.46  -1845.9 1303.68  -1655.38 1481.61
+            -1442.4 1631.94  -1210.95 1751.87  -965.312 1839.17  -710.078 1892.21
+            -450 1910  -414.733 1898.54  -392.937 1868.54  -392.937 1831.46
+            -414.733 1801.46  -450 1790  -578.023 1790  -831.464 1753.56
+            -1077.14 1681.42  -1310.05 1575.06  -1525.45 1436.63  -1718.95 1268.95
+            -1886.63 1075.45  -2025.06 860.047  -2131.42 627.139  -2203.56 381.464
+            -2240 128.023  -2240 -128.023  -2203.56 -381.464  -2131.42 -627.139
+            -2025.06 -860.047  -1886.63 -1075.45  -1718.95 -1268.95  -1525.45 -1436.63
+            -1310.05 -1575.06  -1077.14 -1681.42  -831.464 -1753.56  -578.023 -1790
+            -450 -1790))
+      (outline (polygon signal 0  4250 1790  4214.73 1801.46  4192.94 1831.46  4192.94 1868.54
+            4214.73 1898.54  4250 1910  4510.08 1892.21  4765.31 1839.17
+            5010.95 1751.87  5242.4 1631.94  5455.38 1481.61  5645.9 1303.68
+            5810.41 1101.46  5945.86 878.724  6049.72 639.62  6120.05 388.601
+            6155.55 130.343  6155.55 -130.343  6120.05 -388.601  6049.72 -639.62
+            5945.86 -878.724  5810.41 -1101.46  5645.9 -1303.68  5455.38 -1481.61
+            5242.4 -1631.94  5010.95 -1751.87  4765.31 -1839.17  4510.08 -1892.21
+            4250 -1910  4214.73 -1898.54  4192.94 -1868.54  4192.94 -1831.46
+            4214.73 -1801.46  4250 -1790  4378.02 -1790  4631.46 -1753.56
+            4877.14 -1681.42  5110.05 -1575.06  5325.45 -1436.63  5518.95 -1268.95
+            5686.63 -1075.45  5825.06 -860.047  5931.42 -627.139  6003.56 -381.464
+            6040 -128.023  6040 128.023  6003.56 381.464  5931.42 627.139
+            5825.06 860.047  5686.63 1075.45  5518.95 1268.95  5325.45 1436.63
+            5110.05 1575.06  4877.14 1681.42  4631.46 1753.56  4378.02 1790
+            4250 1790))
+      (outline (path signal 50  -2600 2100  -2600 -2100))
+      (outline (path signal 50  -2600 -2100  6400 -2100))
+      (outline (path signal 50  6400 2100  -2600 2100))
+      (outline (path signal 50  6400 -2100  6400 2100))
+      (outline (path signal 100  -450 1650  4250 1650))
+      (outline (path signal 100  -450 1150  4250 1150))
+      (outline (path signal 100  -450 -1150  4250 -1150))
+      (outline (path signal 100  -450 -1650  4250 -1650))
+      (outline (polygon signal 0  -450 -1100  -420.611 -1109.55  -402.447 -1134.55  -402.447 -1165.45
+            -420.611 -1190.45  -450 -1200  -658.378 -1181.77  -860.424 -1127.63
+            -1050 -1039.23  -1221.35 -919.253  -1369.25 -771.345  -1489.23 -600
+            -1577.63 -410.424  -1631.77 -208.378  -1650 0  -1631.77 208.378
+            -1577.63 410.424  -1489.23 600  -1369.25 771.345  -1221.35 919.253
+            -1050 1039.23  -860.424 1127.63  -658.378 1181.77  -450 1200
+            -420.611 1190.45  -402.447 1165.45  -402.447 1134.55  -420.611 1109.55
+            -450 1100  -551.93 1100  -752.319 1062.54  -942.413 988.899
+            -1115.74 881.58  -1266.39 744.24  -1389.25 581.556  -1480.11 399.068
+            -1535.9 202.99  -1554.71 0  -1535.9 -202.99  -1480.11 -399.068
+            -1389.25 -581.556  -1266.39 -744.24  -1115.74 -881.58  -942.413 -988.899
+            -752.319 -1062.54  -551.93 -1100  -450 -1100))
+      (outline (polygon signal 0  -450 -1600  -420.611 -1609.55  -402.447 -1634.55  -402.447 -1665.45
+            -420.611 -1690.45  -450 -1700  -703.372 -1681.01  -951.084 -1624.47
+            -1187.6 -1531.65  -1407.64 -1404.61  -1606.29 -1246.19  -1779.11 -1059.93
+            -1922.24 -850  -2032.48 -621.08  -2107.38 -378.286  -2145.25 -127.041
+            -2145.25 127.041  -2107.38 378.286  -2032.48 621.08  -1922.24 850
+            -1779.11 1059.93  -1606.29 1246.19  -1407.64 1404.61  -1187.6 1531.65
+            -951.084 1624.47  -703.372 1681.01  -450 1700  -420.611 1690.45
+            -402.447 1665.45  -402.447 1634.55  -420.611 1609.55  -450 1600
+            -569.903 1600  -807.032 1564.26  -1036.18 1493.57  -1252.24 1389.53
+            -1450.38 1254.44  -1626.17 1091.33  -1775.69 903.839  -1895.59 696.16
+            -1983.2 472.931  -2036.57 239.136  -2054.49 0  -2036.57 -239.136
+            -1983.2 -472.931  -1895.59 -696.16  -1775.69 -903.839  -1626.17 -1091.33
+            -1450.38 -1254.44  -1252.24 -1389.53  -1036.18 -1493.57  -807.032 -1564.26
+            -569.903 -1600  -450 -1600))
+      (outline (polygon signal 0  4250 1600  4220.61 1609.55  4202.45 1634.55  4202.45 1665.45
+            4220.61 1690.45  4250 1700  4503.37 1681.01  4751.08 1624.47
+            4987.6 1531.65  5207.64 1404.61  5406.29 1246.19  5579.11 1059.93
+            5722.24 850  5832.48 621.08  5907.38 378.286  5945.25 127.041
+            5945.25 -127.041  5907.38 -378.286  5832.48 -621.08  5722.24 -850
+            5579.11 -1059.93  5406.29 -1246.19  5207.64 -1404.61  4987.6 -1531.65
+            4751.08 -1624.47  4503.37 -1681.01  4250 -1700  4220.61 -1690.45
+            4202.45 -1665.45  4202.45 -1634.55  4220.61 -1609.55  4250 -1600
+            4369.9 -1600  4607.03 -1564.26  4836.19 -1493.57  5052.24 -1389.53
+            5250.38 -1254.44  5426.17 -1091.33  5575.69 -903.839  5695.59 -696.16
+            5783.2 -472.931  5836.56 -239.136  5854.49 0  5836.56 239.136
+            5783.2 472.931  5695.59 696.16  5575.69 903.839  5426.17 1091.33
+            5250.38 1254.44  5052.24 1389.53  4836.19 1493.57  4607.03 1564.26
+            4369.9 1600  4250 1600))
+      (outline (polygon signal 0  4250 1100  4220.61 1109.55  4202.45 1134.55  4202.45 1165.45
+            4220.61 1190.45  4250 1200  4458.38 1181.77  4660.42 1127.63
+            4850 1039.23  5021.35 919.253  5169.25 771.345  5289.23 600
+            5377.63 410.424  5431.77 208.378  5450 0  5431.77 -208.378  5377.63 -410.424
+            5289.23 -600  5169.25 -771.345  5021.35 -919.253  4850 -1039.23
+            4660.42 -1127.63  4458.38 -1181.77  4250 -1200  4220.61 -1190.45
+            4202.45 -1165.45  4202.45 -1134.55  4220.61 -1109.55  4250 -1100
+            4351.93 -1100  4552.32 -1062.54  4742.41 -988.899  4915.74 -881.58
+            5066.39 -744.24  5189.25 -581.556  5280.11 -399.068  5335.9 -202.99
+            5354.71 0  5335.9 202.99  5280.11 399.068  5189.25 581.556  5066.39 744.24
+            4915.74 881.58  4742.41 988.899  4552.32 1062.54  4351.93 1100
+            4250 1100))
+      (pin Round[A]Pad_1500.000000_um 1 0 0)
+      (pin Round[A]Pad_1500.000000_um 2 3800 0)
+    )
+    (image Resistor_THT:R_Array_SIP9
+      (outline (path signal 120  -1440 -1400  21760 -1400))
+      (outline (path signal 120  21760 -1400  21760 1400))
+      (outline (path signal 120  -1440 1400  -1440 -1400))
+      (outline (path signal 120  1270 1400  1270 -1400))
+      (outline (path signal 120  21760 1400  -1440 1400))
+      (outline (path signal 50  -1700 -1650  22050 -1650))
+      (outline (path signal 50  22050 -1650  22050 1650))
+      (outline (path signal 50  -1700 1650  -1700 -1650))
+      (outline (path signal 50  22050 1650  -1700 1650))
+      (outline (path signal 100  -1290 -1250  21610 -1250))
+      (outline (path signal 100  21610 -1250  21610 1250))
+      (outline (path signal 100  -1290 1250  -1290 -1250))
+      (outline (path signal 100  1270 1250  1270 -1250))
+      (outline (path signal 100  21610 1250  -1290 1250))
+      (pin Rect[A]Pad_1600.000000x1600.000000_um 1 0 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 2 2540 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 3 5080 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 4 7620 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 5 10160 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 6 12700 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 7 15240 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 8 17780 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 9 20320 0)
+    )
+    (image "Package_DIP:DIP-40_W15.24mm"
+      (outline (path signal 120  1160 1330  1160 -49590))
+      (outline (path signal 120  1160 -49590  14080 -49590))
+      (outline (path signal 120  6620 1330  1160 1330))
+      (outline (path signal 120  14080 1330  8620 1330))
+      (outline (path signal 120  14080 -49590  14080 1330))
+      (outline (polygon signal 0  8560 1330  8571.46 1365.27  8601.46 1387.06  8638.54 1387.06
+            8668.54 1365.27  8680 1330  8661.95 1135.23  8608.42 947.084
+            8521.23 771.982  8403.35 615.883  8258.79 484.102  8092.48 381.127
+            7910.08 310.465  7717.8 274.522  7522.2 274.522  7329.92 310.465
+            7147.52 381.127  6981.21 484.102  6836.65 615.883  6718.77 771.982
+            6631.58 947.084  6578.05 1135.23  6560 1330  6571.46 1365.27
+            6601.46 1387.06  6638.54 1387.06  6668.54 1365.27  6680 1330
+            6680 1237.42  6716.12 1055.81  6786.98 884.743  6889.85 730.785
+            7020.78 599.855  7174.74 496.983  7345.81 426.124  7527.42 390
+            7712.58 390  7894.19 426.124  8065.26 496.983  8219.22 599.855
+            8350.15 730.785  8453.02 884.743  8523.88 1055.81  8560 1237.42
+            8560 1330))
+      (outline (path signal 50  -1050 1550  -1050 -49800))
+      (outline (path signal 50  -1050 -49800  16300 -49800))
+      (outline (path signal 50  16300 1550  -1050 1550))
+      (outline (path signal 50  16300 -49800  16300 1550))
+      (outline (path signal 100  255 270  1255 1270))
+      (outline (path signal 100  255 -49530  255 270))
+      (outline (path signal 100  1255 1270  14985 1270))
+      (outline (path signal 100  14985 1270  14985 -49530))
+      (outline (path signal 100  14985 -49530  255 -49530))
+      (pin Rect[A]Pad_1600.000000x1600.000000_um 1 0 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 2 0 -2540)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 3 0 -5080)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 4 0 -7620)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 5 0 -10160)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 6 0 -12700)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 7 0 -15240)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 8 0 -17780)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 9 0 -20320)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 10 0 -22860)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 11 0 -25400)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 12 0 -27940)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 13 0 -30480)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 14 0 -33020)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 15 0 -35560)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 16 0 -38100)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 17 0 -40640)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 18 0 -43180)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 19 0 -45720)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 20 0 -48260)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 21 15240 -48260)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 22 15240 -45720)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 23 15240 -43180)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 24 15240 -40640)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 25 15240 -38100)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 26 15240 -35560)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 27 15240 -33020)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 28 15240 -30480)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 29 15240 -27940)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 30 15240 -25400)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 31 15240 -22860)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 32 15240 -20320)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 33 15240 -17780)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 34 15240 -15240)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 35 15240 -12700)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 36 15240 -10160)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 37 15240 -7620)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 38 15240 -5080)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 39 15240 -2540)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 40 15240 0)
+    )
+    (image Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+      (outline (path signal 120  9120 0  8350 0))
+      (outline (path signal 120  8350 -1370  8350 1370))
+      (outline (path signal 120  8350 1370  1810 1370))
+      (outline (path signal 120  1810 -1370  8350 -1370))
+      (outline (path signal 120  1810 1370  1810 -1370))
+      (outline (path signal 120  1040 0  1810 0))
+      (outline (path signal 50  11210 -1500  11210 1500))
+      (outline (path signal 50  11210 1500  -1050 1500))
+      (outline (path signal 50  -1050 -1500  11210 -1500))
+      (outline (path signal 50  -1050 1500  -1050 -1500))
+      (outline (path signal 100  10160 0  8230 0))
+      (outline (path signal 100  8230 -1250  8230 1250))
+      (outline (path signal 100  8230 1250  1930 1250))
+      (outline (path signal 100  1930 -1250  8230 -1250))
+      (outline (path signal 100  1930 1250  1930 -1250))
+      (outline (path signal 100  0 0  1930 0))
+      (pin Round[A]Pad_1600.000000_um 1 0 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 2 10160 0)
+    )
+    (image Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical
+      (outline (path signal 120  -1330 -1270  -1330 -14030))
+      (outline (path signal 120  -1330 -1270  1330 -1270))
+      (outline (path signal 120  -1330 -14030  1330 -14030))
+      (outline (path signal 120  0 1330  1330 1330))
+      (outline (path signal 120  1330 1330  1330 0))
+      (outline (path signal 120  1330 -1270  1330 -14030))
+      (outline (path signal 50  -1800 1800  1750 1800))
+      (outline (path signal 50  -1800 -14450  -1800 1800))
+      (outline (path signal 50  1750 1800  1750 -14450))
+      (outline (path signal 50  1750 -14450  -1800 -14450))
+      (outline (path signal 100  -1270 1270  635 1270))
+      (outline (path signal 100  -1270 -13970  -1270 1270))
+      (outline (path signal 100  635 1270  1270 635))
+      (outline (path signal 100  1270 635  1270 -13970))
+      (outline (path signal 100  1270 -13970  -1270 -13970))
+      (pin Rect[A]Pad_1700.000000x1700.000000_um 1 0 0)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 2 0 -2540)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 3 0 -5080)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 4 0 -7620)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 5 0 -10160)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 6 0 -12700)
+    )
+    (image Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical
+      (outline (path signal 120  -1330 1330  0 1330))
+      (outline (path signal 120  -1330 0  -1330 1330))
+      (outline (path signal 120  -1330 -1270  -1330 -29270))
+      (outline (path signal 120  -1330 -1270  1330 -1270))
+      (outline (path signal 120  -1330 -29270  1330 -29270))
+      (outline (path signal 120  1330 -1270  1330 -29270))
+      (outline (path signal 50  -1800 1800  -1800 -29750))
+      (outline (path signal 50  -1800 -29750  1800 -29750))
+      (outline (path signal 50  1800 1800  -1800 1800))
+      (outline (path signal 50  1800 -29750  1800 1800))
+      (outline (path signal 100  -1270 635  -635 1270))
+      (outline (path signal 100  -1270 -29210  -1270 635))
+      (outline (path signal 100  -635 1270  1270 1270))
+      (outline (path signal 100  1270 1270  1270 -29210))
+      (outline (path signal 100  1270 -29210  -1270 -29210))
+      (pin Rect[A]Pad_1700.000000x1700.000000_um 1 0 0)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 2 0 -2540)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 3 0 -5080)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 4 0 -7620)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 5 0 -10160)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 6 0 -12700)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 7 0 -15240)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 8 0 -17780)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 9 0 -20320)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 10 0 -22860)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 11 0 -25400)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 12 0 -27940)
+    )
+    (image Connector_PinSocket_2.54mm:PinSocket_1x14_P2.54mm_Vertical
+      (outline (path signal 120  -1330 -1270  -1330 -34350))
+      (outline (path signal 120  -1330 -1270  1330 -1270))
+      (outline (path signal 120  -1330 -34350  1330 -34350))
+      (outline (path signal 120  0 1330  1330 1330))
+      (outline (path signal 120  1330 1330  1330 0))
+      (outline (path signal 120  1330 -1270  1330 -34350))
+      (outline (path signal 50  -1800 1800  1750 1800))
+      (outline (path signal 50  -1800 -34800  -1800 1800))
+      (outline (path signal 50  1750 1800  1750 -34800))
+      (outline (path signal 50  1750 -34800  -1800 -34800))
+      (outline (path signal 100  -1270 1270  635 1270))
+      (outline (path signal 100  -1270 -34290  -1270 1270))
+      (outline (path signal 100  635 1270  1270 635))
+      (outline (path signal 100  1270 635  1270 -34290))
+      (outline (path signal 100  1270 -34290  -1270 -34290))
+      (pin Rect[A]Pad_1700.000000x1700.000000_um 1 0 0)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 2 0 -2540)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 3 0 -5080)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 4 0 -7620)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 5 0 -10160)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 6 0 -12700)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 7 0 -15240)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 8 0 -17780)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 9 0 -20320)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 10 0 -22860)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 11 0 -25400)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 12 0 -27940)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 13 0 -30480)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 14 0 -33020)
+    )
+    (image LED_THT:LED_D3.0mm
+      (outline (path signal 120  -290 1236  -290 1080))
+      (outline (path signal 120  -290 -1080  -290 -1236))
+      (outline (polygon signal 0  -242.965 1198.26  -273.844 1177.73  -310.894 1179.27
+            -339.963 1202.29  -349.948 1238.01  -337.035 1272.77  -163.48 1465.48
+            33.019 1634.74  249.314 1777.84  481.946 1892.48  727.19 1976.83
+            981.122 2029.54  1239.68 2049.78  1498.72 2037.2  1754.1 1992.02
+            2001.73 1914.96  2237.65 1807.25  2458.08 1670.62  2659.5 1507.24
+            2838.68 1319.75  2992.76 1111.13  3002.24 1075.28  2988.84 1040.7
+            2957.68 1020.6  2920.66 1022.66  2891.91 1046.09  2820.91 1156.29
+            2650.31 1355.39  2454.36 1529.59  2236.64 1675.69  2001.18 1791.01
+            1752.28 1873.43  1494.52 1921.44  1232.64 1934.15  971.445 1911.33
+            715.734 1853.41  470.204 1761.43  239.366 1637.11  27.46 1482.71
+            -161.622 1301.07  -242.965 1198.26))
+      (outline (polygon signal 0  270.677 1036.8  237.333 1020.58  200.82 1027.05  175.086 1053.75
+            169.96 1090.47  187.401 1123.2  354.055 1262.79  538.497 1377.86
+            737.145 1466.17  946.14 1526.01  1161.42 1556.22  1378.82 1556.2
+            1594.1 1525.96  1803.09 1466.09  2001.72 1377.75  2186.14 1262.65
+            2352.78 1123.03  2370.21 1090.3  2365.08 1053.58  2339.34 1026.88
+            2302.83 1020.41  2269.49 1036.64  2189.8 1113.45  2008.85 1240.94
+            1810.54 1339.27  1599.54 1406.14  1380.79 1439.98  1159.44 1440
+            940.685 1406.19  729.668 1339.35  531.343 1241.05  350.37 1113.6
+            270.677 1036.8))
+      (outline (polygon signal 0  2269.49 -1036.64  2302.83 -1020.41  2339.34 -1026.88
+            2365.08 -1053.58  2370.21 -1090.3  2352.78 -1123.03  2186.14 -1262.65
+            2001.72 -1377.75  1803.09 -1466.09  1594.1 -1525.96  1378.82 -1556.2
+            1161.42 -1556.22  946.14 -1526.01  737.145 -1466.17  538.497 -1377.86
+            354.055 -1262.79  187.401 -1123.2  169.96 -1090.47  175.086 -1053.75
+            200.82 -1027.05  237.333 -1020.58  270.677 -1036.8  350.37 -1113.6
+            531.343 -1241.05  729.668 -1339.35  940.685 -1406.19  1159.44 -1440
+            1380.79 -1439.98  1599.54 -1406.14  1810.54 -1339.27  2008.85 -1240.94
+            2189.8 -1113.45  2269.49 -1036.64))
+      (outline (polygon signal 0  2891.91 -1046.09  2920.66 -1022.66  2957.68 -1020.6  2988.84 -1040.7
+            3002.24 -1075.28  2992.76 -1111.13  2838.68 -1319.75  2659.5 -1507.24
+            2458.08 -1670.62  2237.65 -1807.25  2001.73 -1914.96  1754.1 -1992.02
+            1498.72 -2037.2  1239.68 -2049.78  981.122 -2029.54  727.19 -1976.83
+            481.946 -1892.48  249.314 -1777.84  33.019 -1634.74  -163.48 -1465.48
+            -337.035 -1272.77  -349.948 -1238.01  -339.963 -1202.29  -310.894 -1179.27
+            -273.844 -1177.73  -242.965 -1198.26  -161.622 -1301.07  27.46 -1482.71
+            239.366 -1637.11  470.204 -1761.43  715.734 -1853.41  971.445 -1911.33
+            1232.64 -1934.15  1494.52 -1921.44  1752.28 -1873.43  2001.18 -1791.01
+            2236.64 -1675.69  2454.36 -1529.59  2650.31 -1355.39  2820.91 -1156.29
+            2891.91 -1046.09))
+      (outline (path signal 50  -1150 2250  -1150 -2250))
+      (outline (path signal 50  -1150 -2250  3700 -2250))
+      (outline (path signal 50  3700 2250  -1150 2250))
+      (outline (path signal 50  3700 -2250  3700 2250))
+      (outline (path signal 100  -230 1166.19  -230 -1166.19))
+      (outline (polygon signal 0  -190.526 1135.5  -216.104 1118.16  -246.989 1119.16  -271.385 1138.13
+            -279.974 1167.82  -269.474 1196.88  -90.426 1397.05  114.425 1570.71
+            341.195 1714.59  585.583 1825.94  842.952 1902.66  1108.42 1943.29
+            1376.96 1947.06  1643.46 1913.9  1902.88 1844.44  2150.3 1739.99
+            2381.02 1602.54  2590.67 1434.69  2775.26 1239.63  2931.31 1021.05
+            3055.84 783.113  3146.5 530.318  3201.57 267.463  3220 -0.464
+            3201.44 -268.383  3146.25 -531.211  3055.47 -783.964  2930.82 -1021.85
+            2774.67 -1240.35  2589.98 -1435.32  2380.26 -1603.07  2149.47 -1740.41
+            1902.01 -1844.74  1642.55 -1914.08  1376.03 -1947.12  1107.5 -1943.22
+            842.046 -1902.46  584.713 -1825.62  340.379 -1714.15  113.677 -1570.16
+            -91.091 -1396.4  -270.043 -1196.15  -280.529 -1167.08  -271.927 -1137.4
+            -247.522 -1118.44  -216.636 -1117.45  -191.067 -1134.81  -110.542 -1238.59
+            78.317 -1421.23  291.088 -1575.35  523.5 -1697.87  770.891 -1786.31
+            1028.3 -1838.91  1290.55 -1854.61  1552.4 -1833.1  1808.57 -1774.81
+            2053.94 -1680.9  2283.58 -1553.27  2492.89 -1394.47  2677.65 -1207.69
+            2834.17 -996.682  2959.31 -765.671  3050.55 -519.297  3106.06 -262.503
+            3124.73 -0.442  3106.18 261.629  3050.79 518.449  2959.67 764.867
+            2834.65 995.937  2678.23 1207.02  2493.55 1393.89  2284.32 1552.79
+            2054.74 1680.53  1809.42 1774.55  1553.27 1832.97  1291.44 1854.6
+            1029.17 1839.02  771.742 1786.55  524.309 1698.22  291.838 1575.82
+            78.994 1421.8  -109.952 1239.25  -190.526 1135.5))
+      (outline (path signal 100  2770 0  2750.57 -240.617  2692.8 -475.002  2598.18 -697.085
+            2469.16 -901.113  2309.09 -1081.8  2122.1 -1234.48  1913.04 -1355.18
+            1687.33 -1440.78  1450.81 -1489.06  1209.6 -1498.78  969.961 -1469.69
+            738.093 -1402.52  520 -1299.04  321.332 -1161.91  147.234 -994.684
+            2.215 -801.699  -109.969 -587.95  -186.413 -358.973  -225.136 -120.7
+            -225.136 120.7  -186.413 358.973  -109.969 587.95  2.215 801.699
+            147.234 994.684  321.332 1161.91  520 1299.04  738.093 1402.52
+            969.961 1469.69  1209.6 1498.78  1450.81 1489.06  1687.33 1440.78
+            1913.04 1355.18  2122.1 1234.48  2309.09 1081.8  2469.16 901.113
+            2598.18 697.085  2692.8 475.002  2750.57 240.617  2770 0))
+      (pin Rect[A]Pad_1800.000000x1800.000000_um 1 0 0)
+      (pin Round[A]Pad_1800.000000_um 2 2540 0)
+    )
+    (image "Package_DIP:DIP-16_W7.62mm_LongPads"
+      (outline (path signal 120  1560 1330  1560 -19110))
+      (outline (path signal 120  1560 -19110  6060 -19110))
+      (outline (path signal 120  2810 1330  1560 1330))
+      (outline (path signal 120  6060 1330  4810 1330))
+      (outline (path signal 120  6060 -19110  6060 1330))
+      (outline (polygon signal 0  4750 1330  4761.46 1365.27  4791.46 1387.06  4828.54 1387.06
+            4858.54 1365.27  4870 1330  4851.95 1135.23  4798.42 947.084
+            4711.23 771.982  4593.35 615.883  4448.79 484.102  4282.48 381.127
+            4100.08 310.465  3907.8 274.522  3712.2 274.522  3519.92 310.465
+            3337.52 381.127  3171.21 484.102  3026.65 615.883  2908.77 771.982
+            2821.58 947.084  2768.05 1135.23  2750 1330  2761.46 1365.27
+            2791.46 1387.06  2828.54 1387.06  2858.54 1365.27  2870 1330
+            2870 1237.42  2906.12 1055.81  2976.98 884.743  3079.86 730.785
+            3210.78 599.855  3364.74 496.983  3535.81 426.124  3717.42 390
+            3902.58 390  4084.19 426.124  4255.26 496.983  4409.22 599.855
+            4540.15 730.785  4643.02 884.743  4713.88 1055.81  4750 1237.42
+            4750 1330))
+      (outline (path signal 50  -1450 1550  -1450 -19300))
+      (outline (path signal 50  -1450 -19300  9100 -19300))
+      (outline (path signal 50  9100 1550  -1450 1550))
+      (outline (path signal 50  9100 -19300  9100 1550))
+      (outline (path signal 100  635 270  1635 1270))
+      (outline (path signal 100  635 -19050  635 270))
+      (outline (path signal 100  1635 1270  6985 1270))
+      (outline (path signal 100  6985 1270  6985 -19050))
+      (outline (path signal 100  6985 -19050  635 -19050))
+      (pin Rect[A]Pad_2400.000000x1600.000000_um 1 0 0)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 2 0 -2540)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 3 0 -5080)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 4 0 -7620)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 5 0 -10160)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 6 0 -12700)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 7 0 -15240)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 8 0 -17780)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 9 7620 -17780)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 10 7620 -15240)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 11 7620 -12700)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 12 7620 -10160)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 13 7620 -7620)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 14 7620 -5080)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 15 7620 -2540)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 16 7620 0)
+    )
+    (image "Display:HLCP-J100"
+      (outline (path signal 120  -1700 1700  -1700 0))
+      (outline (path signal 120  -1410 1410  9030 1410))
+      (outline (path signal 120  -1410 -24270  -1410 1410))
+      (outline (path signal 120  0 1700  -1700 1700))
+      (outline (path signal 120  9030 1410  9030 -24270))
+      (outline (path signal 120  9030 -24270  -1410 -24270))
+      (outline (path signal 50  -1520 1520  -1520 -24380))
+      (outline (path signal 50  -1520 1520  9140 1520))
+      (outline (path signal 50  -1520 -24380  9140 -24380))
+      (outline (path signal 50  9140 -24380  9140 1520))
+      (outline (path signal 100  -1270 0  -1270 -24130))
+      (outline (path signal 100  -1270 -24130  8890 -24130))
+      (outline (path signal 100  0 1270  -1270 0))
+      (outline (path signal 100  0 1270  8890 1270))
+      (outline (path signal 100  8890 1270  8890 -24130))
+      (pin Rect[A]Pad_2032.000000x2032.000000_um (rotate 270) 1 0 0)
+      (pin Round[A]Pad_2032.000000_um (rotate 270) 2 0 -2540)
+      (pin Round[A]Pad_2032.000000_um (rotate 270) 3 0 -5080)
+      (pin Round[A]Pad_2032.000000_um (rotate 270) 4 0 -7620)
+      (pin Round[A]Pad_2032.000000_um (rotate 270) 5 0 -10160)
+      (pin Round[A]Pad_2032.000000_um (rotate 270) 6 0 -12700)
+      (pin Round[A]Pad_2032.000000_um (rotate 270) 7 0 -15240)
+      (pin Round[A]Pad_2032.000000_um (rotate 270) 8 0 -17780)
+      (pin Round[A]Pad_2032.000000_um (rotate 270) 9 0 -20320)
+      (pin Round[A]Pad_2032.000000_um (rotate 270) 10 0 -22860)
+      (pin Round[A]Pad_2032.000000_um (rotate 270) 11 7620 -22860)
+      (pin Round[A]Pad_2032.000000_um (rotate 270) 12 7620 -20320)
+      (pin Round[A]Pad_2032.000000_um (rotate 270) 13 7620 -17780)
+      (pin Round[A]Pad_2032.000000_um (rotate 270) 14 7620 -15240)
+      (pin Round[A]Pad_2032.000000_um (rotate 270) 15 7620 -12700)
+      (pin Round[A]Pad_2032.000000_um (rotate 270) 16 7620 -10160)
+      (pin Round[A]Pad_2032.000000_um (rotate 270) 17 7620 -7620)
+      (pin Round[A]Pad_2032.000000_um (rotate 270) 18 7620 -5080)
+      (pin Round[A]Pad_2032.000000_um (rotate 270) 19 7620 -2540)
+      (pin Round[A]Pad_2032.000000_um (rotate 270) 20 7620 0)
+    )
+    (image Capacitor_THT:CP_Radial_D8.0mm_P5.00mm
+      (outline (path signal 120  -1909.7 2315  -1109.7 2315))
+      (outline (path signal 120  -1509.7 2715  -1509.7 1915))
+      (outline (path signal 120  2500 4080  2500 -4080))
+      (outline (path signal 120  2540 4080  2540 -4080))
+      (outline (path signal 120  2580 4080  2580 -4080))
+      (outline (path signal 120  2620 4079  2620 -4079))
+      (outline (path signal 120  2660 4077  2660 -4077))
+      (outline (path signal 120  2700 4076  2700 -4076))
+      (outline (path signal 120  2740 4074  2740 -4074))
+      (outline (path signal 120  2780 4071  2780 -4071))
+      (outline (path signal 120  2820 4068  2820 -4068))
+      (outline (path signal 120  2860 4065  2860 -4065))
+      (outline (path signal 120  2900 4061  2900 -4061))
+      (outline (path signal 120  2940 4057  2940 -4057))
+      (outline (path signal 120  2980 4052  2980 -4052))
+      (outline (path signal 120  3020 4048  3020 -4048))
+      (outline (path signal 120  3060 4042  3060 -4042))
+      (outline (path signal 120  3100 4037  3100 -4037))
+      (outline (path signal 120  3140 4030  3140 -4030))
+      (outline (path signal 120  3180 4024  3180 -4024))
+      (outline (path signal 120  3221 4017  3221 -4017))
+      (outline (path signal 120  3261 4010  3261 -4010))
+      (outline (path signal 120  3301 4002  3301 -4002))
+      (outline (path signal 120  3341 3994  3341 -3994))
+      (outline (path signal 120  3381 3985  3381 -3985))
+      (outline (path signal 120  3421 3976  3421 -3976))
+      (outline (path signal 120  3461 3967  3461 -3967))
+      (outline (path signal 120  3501 3957  3501 -3957))
+      (outline (path signal 120  3541 3947  3541 -3947))
+      (outline (path signal 120  3581 3936  3581 -3936))
+      (outline (path signal 120  3621 3925  3621 -3925))
+      (outline (path signal 120  3661 3914  3661 -3914))
+      (outline (path signal 120  3701 3902  3701 -3902))
+      (outline (path signal 120  3741 3889  3741 -3889))
+      (outline (path signal 120  3781 3877  3781 -3877))
+      (outline (path signal 120  3821 3863  3821 -3863))
+      (outline (path signal 120  3861 3850  3861 -3850))
+      (outline (path signal 120  3901 3835  3901 -3835))
+      (outline (path signal 120  3941 3821  3941 -3821))
+      (outline (path signal 120  3981 3805  3981 1040))
+      (outline (path signal 120  3981 -1040  3981 -3805))
+      (outline (path signal 120  4021 3790  4021 1040))
+      (outline (path signal 120  4021 -1040  4021 -3790))
+      (outline (path signal 120  4061 3774  4061 1040))
+      (outline (path signal 120  4061 -1040  4061 -3774))
+      (outline (path signal 120  4101 3757  4101 1040))
+      (outline (path signal 120  4101 -1040  4101 -3757))
+      (outline (path signal 120  4141 3740  4141 1040))
+      (outline (path signal 120  4141 -1040  4141 -3740))
+      (outline (path signal 120  4181 3722  4181 1040))
+      (outline (path signal 120  4181 -1040  4181 -3722))
+      (outline (path signal 120  4221 3704  4221 1040))
+      (outline (path signal 120  4221 -1040  4221 -3704))
+      (outline (path signal 120  4261 3686  4261 1040))
+      (outline (path signal 120  4261 -1040  4261 -3686))
+      (outline (path signal 120  4301 3666  4301 1040))
+      (outline (path signal 120  4301 -1040  4301 -3666))
+      (outline (path signal 120  4341 3647  4341 1040))
+      (outline (path signal 120  4341 -1040  4341 -3647))
+      (outline (path signal 120  4381 3627  4381 1040))
+      (outline (path signal 120  4381 -1040  4381 -3627))
+      (outline (path signal 120  4421 3606  4421 1040))
+      (outline (path signal 120  4421 -1040  4421 -3606))
+      (outline (path signal 120  4461 3584  4461 1040))
+      (outline (path signal 120  4461 -1040  4461 -3584))
+      (outline (path signal 120  4501 3562  4501 1040))
+      (outline (path signal 120  4501 -1040  4501 -3562))
+      (outline (path signal 120  4541 3540  4541 1040))
+      (outline (path signal 120  4541 -1040  4541 -3540))
+      (outline (path signal 120  4581 3517  4581 1040))
+      (outline (path signal 120  4581 -1040  4581 -3517))
+      (outline (path signal 120  4621 3493  4621 1040))
+      (outline (path signal 120  4621 -1040  4621 -3493))
+      (outline (path signal 120  4661 3469  4661 1040))
+      (outline (path signal 120  4661 -1040  4661 -3469))
+      (outline (path signal 120  4701 3444  4701 1040))
+      (outline (path signal 120  4701 -1040  4701 -3444))
+      (outline (path signal 120  4741 3418  4741 1040))
+      (outline (path signal 120  4741 -1040  4741 -3418))
+      (outline (path signal 120  4781 3392  4781 1040))
+      (outline (path signal 120  4781 -1040  4781 -3392))
+      (outline (path signal 120  4821 3365  4821 1040))
+      (outline (path signal 120  4821 -1040  4821 -3365))
+      (outline (path signal 120  4861 3338  4861 1040))
+      (outline (path signal 120  4861 -1040  4861 -3338))
+      (outline (path signal 120  4901 3309  4901 1040))
+      (outline (path signal 120  4901 -1040  4901 -3309))
+      (outline (path signal 120  4941 3280  4941 1040))
+      (outline (path signal 120  4941 -1040  4941 -3280))
+      (outline (path signal 120  4981 3250  4981 1040))
+      (outline (path signal 120  4981 -1040  4981 -3250))
+      (outline (path signal 120  5021 3220  5021 1040))
+      (outline (path signal 120  5021 -1040  5021 -3220))
+      (outline (path signal 120  5061 3189  5061 1040))
+      (outline (path signal 120  5061 -1040  5061 -3189))
+      (outline (path signal 120  5101 3156  5101 1040))
+      (outline (path signal 120  5101 -1040  5101 -3156))
+      (outline (path signal 120  5141 3124  5141 1040))
+      (outline (path signal 120  5141 -1040  5141 -3124))
+      (outline (path signal 120  5181 3090  5181 1040))
+      (outline (path signal 120  5181 -1040  5181 -3090))
+      (outline (path signal 120  5221 3055  5221 1040))
+      (outline (path signal 120  5221 -1040  5221 -3055))
+      (outline (path signal 120  5261 3019  5261 1040))
+      (outline (path signal 120  5261 -1040  5261 -3019))
+      (outline (path signal 120  5301 2983  5301 1040))
+      (outline (path signal 120  5301 -1040  5301 -2983))
+      (outline (path signal 120  5341 2945  5341 1040))
+      (outline (path signal 120  5341 -1040  5341 -2945))
+      (outline (path signal 120  5381 2907  5381 1040))
+      (outline (path signal 120  5381 -1040  5381 -2907))
+      (outline (path signal 120  5421 2867  5421 1040))
+      (outline (path signal 120  5421 -1040  5421 -2867))
+      (outline (path signal 120  5461 2826  5461 1040))
+      (outline (path signal 120  5461 -1040  5461 -2826))
+      (outline (path signal 120  5501 2784  5501 1040))
+      (outline (path signal 120  5501 -1040  5501 -2784))
+      (outline (path signal 120  5541 2741  5541 1040))
+      (outline (path signal 120  5541 -1040  5541 -2741))
+      (outline (path signal 120  5581 2697  5581 1040))
+      (outline (path signal 120  5581 -1040  5581 -2697))
+      (outline (path signal 120  5621 2651  5621 1040))
+      (outline (path signal 120  5621 -1040  5621 -2651))
+      (outline (path signal 120  5661 2604  5661 1040))
+      (outline (path signal 120  5661 -1040  5661 -2604))
+      (outline (path signal 120  5701 2556  5701 1040))
+      (outline (path signal 120  5701 -1040  5701 -2556))
+      (outline (path signal 120  5741 2505  5741 1040))
+      (outline (path signal 120  5741 -1040  5741 -2505))
+      (outline (path signal 120  5781 2454  5781 1040))
+      (outline (path signal 120  5781 -1040  5781 -2454))
+      (outline (path signal 120  5821 2400  5821 1040))
+      (outline (path signal 120  5821 -1040  5821 -2400))
+      (outline (path signal 120  5861 2345  5861 1040))
+      (outline (path signal 120  5861 -1040  5861 -2345))
+      (outline (path signal 120  5901 2287  5901 1040))
+      (outline (path signal 120  5901 -1040  5901 -2287))
+      (outline (path signal 120  5941 2228  5941 1040))
+      (outline (path signal 120  5941 -1040  5941 -2228))
+      (outline (path signal 120  5981 2166  5981 1040))
+      (outline (path signal 120  5981 -1040  5981 -2166))
+      (outline (path signal 120  6021 2102  6021 1040))
+      (outline (path signal 120  6021 -1040  6021 -2102))
+      (outline (path signal 120  6061 2034  6061 -2034))
+      (outline (path signal 120  6101 1964  6101 -1964))
+      (outline (path signal 120  6141 1890  6141 -1890))
+      (outline (path signal 120  6181 1813  6181 -1813))
+      (outline (path signal 120  6221 1731  6221 -1731))
+      (outline (path signal 120  6261 1645  6261 -1645))
+      (outline (path signal 120  6301 1552  6301 -1552))
+      (outline (path signal 120  6341 1453  6341 -1453))
+      (outline (path signal 120  6381 1346  6381 -1346))
+      (outline (path signal 120  6421 1229  6421 -1229))
+      (outline (path signal 120  6461 1098  6461 -1098))
+      (outline (path signal 120  6501 948  6501 -948))
+      (outline (path signal 120  6541 768  6541 -768))
+      (outline (path signal 120  6581 533  6581 -533))
+      (outline (path signal 120  6620 0  6600.77 -397.637  6543.24 -791.562  6447.97 -1178.1
+            6315.84 -1553.63  6148.08 -1914.66  5946.26 -2257.81  5712.26 -2579.88
+            5448.27 -2877.87  5156.75 -3148.98  4840.43 -3390.69  4502.25 -3600.75
+            4145.38 -3777.18  3773.15 -3918.35  3389.03 -4022.94  2996.61 -4089.96
+            2599.55 -4118.8  2201.57 -4109.18  1806.37 -4061.19  1417.65 -3975.29
+            1039.03 -3852.27  674.051 -3693.28  326.122 -3499.81  -1.51 -3273.66
+            -305.785 -3016.95  -583.864 -2732.07  -833.15 -2421.68  -1051.32 -2088.68
+            -1236.32 -1736.17  -1386.44 -1367.46  -1500.28 -985.981  -1576.77 -595.295
+            -1615.19 -199.051  -1615.19 199.051  -1576.77 595.295  -1500.28 985.981
+            -1386.44 1367.46  -1236.32 1736.17  -1051.32 2088.68  -833.15 2421.68
+            -583.864 2732.07  -305.785 3016.95  -1.51 3273.66  326.122 3499.81
+            674.051 3693.28  1039.03 3852.27  1417.65 3975.29  1806.37 4061.19
+            2201.57 4109.18  2599.55 4118.8  2996.61 4089.96  3389.03 4022.94
+            3773.15 3918.35  4145.38 3777.18  4502.25 3600.75  4840.43 3390.69
+            5156.75 3148.98  5448.27 2877.87  5712.26 2579.88  5946.26 2257.81
+            6148.08 1914.66  6315.84 1553.63  6447.97 1178.1  6543.24 791.562
+            6600.77 397.637  6620 0))
+      (outline (path signal 50  6750 0  6730.76 -403.988  6673.2 -804.318  6577.85 -1197.36
+            6445.56 -1579.57  6277.55 -1947.46  6075.33 -2297.72  5840.73 -2627.18
+            5575.87 -2932.84  5283.16 -3211.94  4965.24 -3461.95  4625 -3680.61
+            4265.51 -3865.94  3890.04 -4016.25  3501.97 -4130.2  3104.84 -4206.74
+            2702.22 -4245.19  2297.78 -4245.19  1895.16 -4206.74  1498.03 -4130.2
+            1109.96 -4016.25  734.486 -3865.94  375 -3680.61  34.758 -3461.95
+            -283.158 -3211.94  -575.87 -2932.84  -840.726 -2627.18  -1075.33 -2297.72
+            -1277.55 -1947.46  -1445.56 -1579.57  -1577.85 -1197.36  -1673.2 -804.318
+            -1730.76 -403.988  -1750 0  -1730.76 403.988  -1673.2 804.318
+            -1577.85 1197.36  -1445.56 1579.57  -1277.55 1947.46  -1075.33 2297.72
+            -840.726 2627.18  -575.87 2932.84  -283.158 3211.94  34.758 3461.95
+            375 3680.61  734.486 3865.94  1109.96 4016.25  1498.03 4130.2
+            1895.16 4206.74  2297.78 4245.19  2702.22 4245.19  3104.84 4206.74
+            3501.97 4130.2  3890.04 4016.25  4265.51 3865.94  4625 3680.61
+            4965.24 3461.95  5283.16 3211.94  5575.87 2932.84  5840.73 2627.18
+            6075.33 2297.72  6277.55 1947.46  6445.56 1579.57  6577.85 1197.36
+            6673.2 804.318  6730.76 403.988  6750 0))
+      (outline (path signal 100  -926.759 1747.5  -126.759 1747.5))
+      (outline (path signal 100  -526.759 2147.5  -526.759 1347.5))
+      (outline (path signal 100  6500 0  6480.74 -392.069  6423.14 -780.361  6327.76 -1161.14
+            6195.52 -1530.73  6027.69 -1885.59  5825.88 -2222.28  5592.04 -2537.57
+            5328.43 -2828.43  5037.57 -3092.04  4722.28 -3325.88  4385.59 -3527.68
+            4030.73 -3695.52  3661.14 -3827.76  3280.36 -3923.14  2892.07 -3980.74
+            2500 -4000  2107.93 -3980.74  1719.64 -3923.14  1338.86 -3827.76
+            969.266 -3695.52  614.413 -3527.68  277.719 -3325.88  -37.573 -3092.04
+            -328.427 -2828.43  -592.042 -2537.57  -825.878 -2222.28  -1027.68 -1885.59
+            -1195.52 -1530.73  -1327.76 -1161.14  -1423.14 -780.361  -1480.74 -392.069
+            -1500 0  -1480.74 392.069  -1423.14 780.361  -1327.76 1161.14
+            -1195.52 1530.73  -1027.68 1885.59  -825.878 2222.28  -592.042 2537.57
+            -328.427 2828.43  -37.573 3092.04  277.719 3325.88  614.413 3527.68
+            969.266 3695.52  1338.86 3827.76  1719.64 3923.14  2107.93 3980.74
+            2500 4000  2892.07 3980.74  3280.36 3923.14  3661.14 3827.76
+            4030.73 3695.52  4385.59 3527.68  4722.28 3325.88  5037.57 3092.04
+            5328.43 2828.43  5592.04 2537.57  5825.88 2222.28  6027.69 1885.59
+            6195.52 1530.73  6327.76 1161.14  6423.14 780.361  6480.74 392.069
+            6500 0))
+      (pin Rect[A]Pad_1600.000000x1600.000000_um 1 0 0)
+      (pin Round[A]Pad_1600.000000_um 2 5000 0)
+    )
+    (image "Package_DIP:DIP-14_W7.62mm_LongPads"
+      (outline (path signal 120  1560 1330  1560 -16570))
+      (outline (path signal 120  1560 -16570  6060 -16570))
+      (outline (path signal 120  2810 1330  1560 1330))
+      (outline (path signal 120  6060 1330  4810 1330))
+      (outline (path signal 120  6060 -16570  6060 1330))
+      (outline (polygon signal 0  4750 1330  4761.46 1365.27  4791.46 1387.06  4828.54 1387.06
+            4858.54 1365.27  4870 1330  4851.95 1135.23  4798.42 947.084
+            4711.23 771.982  4593.35 615.883  4448.79 484.102  4282.48 381.127
+            4100.08 310.465  3907.8 274.522  3712.2 274.522  3519.92 310.465
+            3337.52 381.127  3171.21 484.102  3026.65 615.883  2908.77 771.982
+            2821.58 947.084  2768.05 1135.23  2750 1330  2761.46 1365.27
+            2791.46 1387.06  2828.54 1387.06  2858.54 1365.27  2870 1330
+            2870 1237.42  2906.12 1055.81  2976.98 884.743  3079.86 730.785
+            3210.78 599.855  3364.74 496.983  3535.81 426.124  3717.42 390
+            3902.58 390  4084.19 426.124  4255.26 496.983  4409.22 599.855
+            4540.15 730.785  4643.02 884.743  4713.88 1055.81  4750 1237.42
+            4750 1330))
+      (outline (path signal 50  -1450 1550  -1450 -16800))
+      (outline (path signal 50  -1450 -16800  9100 -16800))
+      (outline (path signal 50  9100 1550  -1450 1550))
+      (outline (path signal 50  9100 -16800  9100 1550))
+      (outline (path signal 100  635 270  1635 1270))
+      (outline (path signal 100  635 -16510  635 270))
+      (outline (path signal 100  1635 1270  6985 1270))
+      (outline (path signal 100  6985 1270  6985 -16510))
+      (outline (path signal 100  6985 -16510  635 -16510))
+      (pin Rect[A]Pad_2400.000000x1600.000000_um 1 0 0)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 2 0 -2540)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 3 0 -5080)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 4 0 -7620)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 5 0 -10160)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 6 0 -12700)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 7 0 -15240)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 8 7620 -15240)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 9 7620 -12700)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 10 7620 -10160)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 11 7620 -7620)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 12 7620 -5080)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 13 7620 -2540)
+      (pin Oval[A]Pad_2400.000000x1600.000000_um 14 7620 0)
+    )
+    (image Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal::1
+      (outline (path signal 120  940 0  1890 0))
+      (outline (path signal 120  1890 920  1890 -920))
+      (outline (path signal 120  1890 -920  5730 -920))
+      (outline (path signal 120  5730 920  1890 920))
+      (outline (path signal 120  5730 -920  5730 920))
+      (outline (path signal 120  6680 0  5730 0))
+      (outline (path signal 50  -950 1050  -950 -1050))
+      (outline (path signal 50  -950 -1050  8570 -1050))
+      (outline (path signal 50  8570 1050  -950 1050))
+      (outline (path signal 50  8570 -1050  8570 1050))
+      (outline (path signal 100  0 0  2010 0))
+      (outline (path signal 100  2010 800  2010 -800))
+      (outline (path signal 100  2010 -800  5610 -800))
+      (outline (path signal 100  5610 800  2010 800))
+      (outline (path signal 100  5610 -800  5610 800))
+      (outline (path signal 100  7620 0  5610 0))
+      (pin Round[A]Pad_1400.000000_um 1 0 0)
+      (pin Oval[A]Pad_1400.000000x1400.000000_um 2 7620 0)
+    )
+    (image Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal::1
+      (outline (path signal 120  9120 0  8350 0))
+      (outline (path signal 120  1040 0  1810 0))
+      (outline (path signal 120  1810 1370  1810 -1370  8350 -1370  8350 1370  1810 1370))
+      (outline (path signal 50  -1050 1500  -1050 -1500  11210 -1500  11210 1500  -1050 1500))
+      (outline (path signal 100  10160 0  8230 0))
+      (outline (path signal 100  0 0  1930 0))
+      (outline (path signal 100  1930 1250  1930 -1250  8230 -1250  8230 1250  1930 1250))
+      (pin Round[A]Pad_1600.000000_um 1 0 0)
+      (pin Round[A]Pad_1600.000000_um 2 10160 0)
+    )
+    (image Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical
+      (outline (path signal 120  -3870 1330  -3870 -39430))
+      (outline (path signal 120  -3870 1330  -1270 1330))
+      (outline (path signal 120  -3870 -39430  1330 -39430))
+      (outline (path signal 120  -1270 1330  -1270 -1270))
+      (outline (path signal 120  -1270 -1270  1330 -1270))
+      (outline (path signal 120  0 1330  1330 1330))
+      (outline (path signal 120  1330 1330  1330 0))
+      (outline (path signal 120  1330 -1270  1330 -39430))
+      (outline (path signal 50  -4340 1800  1760 1800))
+      (outline (path signal 50  -4340 -39900  -4340 1800))
+      (outline (path signal 50  1760 1800  1760 -39900))
+      (outline (path signal 50  1760 -39900  -4340 -39900))
+      (outline (path signal 100  -3810 1270  270 1270))
+      (outline (path signal 100  -3810 -39370  -3810 1270))
+      (outline (path signal 100  270 1270  1270 270))
+      (outline (path signal 100  1270 270  1270 -39370))
+      (outline (path signal 100  1270 -39370  -3810 -39370))
+      (pin Rect[A]Pad_1700.000000x1700.000000_um 1 0 0)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 2 -2540 0)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 3 0 -2540)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 4 -2540 -2540)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 5 0 -5080)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 6 -2540 -5080)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 7 0 -7620)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 8 -2540 -7620)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 9 0 -10160)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 10 -2540 -10160)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 11 0 -12700)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 12 -2540 -12700)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 13 0 -15240)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 14 -2540 -15240)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 15 0 -17780)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 16 -2540 -17780)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 17 0 -20320)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 18 -2540 -20320)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 19 0 -22860)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 20 -2540 -22860)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 21 0 -25400)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 22 -2540 -25400)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 23 0 -27940)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 24 -2540 -27940)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 25 0 -30480)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 26 -2540 -30480)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 27 0 -33020)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 28 -2540 -33020)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 29 0 -35560)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 30 -2540 -35560)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 31 0 -38100)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 32 -2540 -38100)
+    )
+    (image Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical
+      (outline (path signal 120  -1330 1330  0 1330))
+      (outline (path signal 120  -1330 0  -1330 1330))
+      (outline (path signal 120  -1330 -1270  -1330 -24190))
+      (outline (path signal 120  -1330 -1270  1330 -1270))
+      (outline (path signal 120  -1330 -24190  1330 -24190))
+      (outline (path signal 120  1330 -1270  1330 -24190))
+      (outline (path signal 50  -1800 1800  -1800 -24650))
+      (outline (path signal 50  -1800 -24650  1800 -24650))
+      (outline (path signal 50  1800 1800  -1800 1800))
+      (outline (path signal 50  1800 -24650  1800 1800))
+      (outline (path signal 100  -1270 635  -635 1270))
+      (outline (path signal 100  -1270 -24130  -1270 635))
+      (outline (path signal 100  -635 1270  1270 1270))
+      (outline (path signal 100  1270 1270  1270 -24130))
+      (outline (path signal 100  1270 -24130  -1270 -24130))
+      (pin Rect[A]Pad_1700.000000x1700.000000_um 1 0 0)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 2 0 -2540)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 3 0 -5080)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 4 0 -7620)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 5 0 -10160)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 6 0 -12700)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 7 0 -15240)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 8 0 -17780)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 9 0 -20320)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 10 0 -22860)
+    )
+    (image Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Vertical
+      (outline (path signal 120  -1330 1330  0 1330))
+      (outline (path signal 120  -1330 0  -1330 1330))
+      (outline (path signal 120  -1330 -1270  -1330 -8950))
+      (outline (path signal 120  -1330 -1270  1270 -1270))
+      (outline (path signal 120  -1330 -8950  3870 -8950))
+      (outline (path signal 120  1270 1330  3870 1330))
+      (outline (path signal 120  1270 -1270  1270 1330))
+      (outline (path signal 120  3870 1330  3870 -8950))
+      (outline (path signal 50  -1800 1800  -1800 -9400))
+      (outline (path signal 50  -1800 -9400  4350 -9400))
+      (outline (path signal 50  4350 1800  -1800 1800))
+      (outline (path signal 50  4350 -9400  4350 1800))
+      (outline (path signal 100  -1270 0  0 1270))
+      (outline (path signal 100  -1270 -8890  -1270 0))
+      (outline (path signal 100  0 1270  3810 1270))
+      (outline (path signal 100  3810 1270  3810 -8890))
+      (outline (path signal 100  3810 -8890  -1270 -8890))
+      (pin Rect[A]Pad_1700.000000x1700.000000_um 1 0 0)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 2 2540 0)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 3 0 -2540)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 4 2540 -2540)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 5 0 -5080)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 6 2540 -5080)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 7 0 -7620)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 8 2540 -7620)
+    )
+    (image Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal::2
+      (outline (path signal 120  1040 0  1810 0))
+      (outline (path signal 120  1810 1370  1810 -1370))
+      (outline (path signal 120  1810 -1370  8350 -1370))
+      (outline (path signal 120  8350 1370  1810 1370))
+      (outline (path signal 120  8350 -1370  8350 1370))
+      (outline (path signal 120  9120 0  8350 0))
+      (outline (path signal 50  -1050 1500  -1050 -1500))
+      (outline (path signal 50  -1050 -1500  11210 -1500))
+      (outline (path signal 50  11210 1500  -1050 1500))
+      (outline (path signal 50  11210 -1500  11210 1500))
+      (outline (path signal 100  0 0  1930 0))
+      (outline (path signal 100  1930 1250  1930 -1250))
+      (outline (path signal 100  1930 -1250  8230 -1250))
+      (outline (path signal 100  8230 1250  1930 1250))
+      (outline (path signal 100  8230 -1250  8230 1250))
+      (outline (path signal 100  10160 0  8230 0))
+      (pin Round[A]Pad_1600.000000_um 1 0 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 2 10160 0)
+    )
+    (image Button_Switch_THT:SW_PUSH_6mm
+      (outline (path signal 120  5500 1000  1000 1000))
+      (outline (path signal 120  -250 -1500  -250 -3000))
+      (outline (path signal 120  6750 -3000  6750 -1500))
+      (outline (path signal 120  1000 -5500  5500 -5500))
+      (outline (path signal 50  8000 1500  8000 1250))
+      (outline (path signal 50  7750 1500  8000 1500))
+      (outline (path signal 50  -1250 1500  7750 1500))
+      (outline (path signal 50  -1500 1500  -1250 1500))
+      (outline (path signal 50  8000 1250  8000 -5750))
+      (outline (path signal 50  -1500 1250  -1500 1500))
+      (outline (path signal 50  -1500 -5750  -1500 1250))
+      (outline (path signal 50  -1500 -5750  -1500 -6000))
+      (outline (path signal 50  8000 -6000  8000 -5750))
+      (outline (path signal 50  7750 -6000  8000 -6000))
+      (outline (path signal 50  7750 -6000  -1250 -6000))
+      (outline (path signal 50  -1500 -6000  -1250 -6000))
+      (outline (path signal 100  6250 750  6250 -5250))
+      (outline (path signal 100  3250 750  6250 750))
+      (outline (path signal 100  250 750  3250 750))
+      (outline (path signal 100  6250 -5250  250 -5250))
+      (outline (path signal 100  250 -5250  250 750))
+      (outline (path signal 100  3250 -4265.56  2975.55 -4246.79  2706.21 -4190.82  2447 -4098.7
+            2202.74 -3972.14  1978 -3813.5  1776.95 -3625.73  1603.35 -3412.34
+            1460.41 -3177.29  1350.81 -2924.97  1276.59 -2660.08  1239.13 -2387.55
+            1239.13 -2112.45  1276.59 -1839.92  1350.81 -1575.03  1460.41 -1322.71
+            1603.35 -1087.66  1776.95 -874.27  1978 -686.504  2202.74 -527.863
+            2447 -401.302  2706.21 -309.179  2975.55 -253.209  3250 -234.436
+            3524.45 -253.209  3793.79 -309.179  4053 -401.302  4297.26 -527.863
+            4522 -686.504  4723.05 -874.27  4896.65 -1087.66  5039.59 -1322.71
+            5149.19 -1575.03  5223.41 -1839.92  5260.86 -2112.45  5260.86 -2387.55
+            5223.41 -2660.08  5149.19 -2924.97  5039.59 -3177.29  4896.65 -3412.34
+            4723.05 -3625.73  4522 -3813.5  4297.26 -3972.14  4053 -4098.7
+            3793.79 -4190.82  3524.45 -4246.79  3250 -4265.56))
+      (pin Round[A]Pad_2000.000000_um (rotate 90) 1 0 0)
+      (pin Round[A]Pad_2000.000000_um (rotate 90) 1@1 6500 0)
+      (pin Round[A]Pad_2000.000000_um (rotate 90) 2 0 -4500)
+      (pin Round[A]Pad_2000.000000_um (rotate 90) 2@1 6500 -4500)
+    )
+    (image Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm
+      (outline (path signal 120  -1120 1370  -1120 -1370))
+      (outline (path signal 120  -1120 1370  6120 1370))
+      (outline (path signal 120  -1120 -1370  6120 -1370))
+      (outline (path signal 120  6120 1370  6120 -1370))
+      (outline (path signal 50  -1250 1500  -1250 -1500))
+      (outline (path signal 50  -1250 -1500  6250 -1500))
+      (outline (path signal 50  6250 1500  -1250 1500))
+      (outline (path signal 50  6250 -1500  6250 1500))
+      (outline (path signal 100  -1000 1250  -1000 -1250))
+      (outline (path signal 100  -1000 -1250  6000 -1250))
+      (outline (path signal 100  6000 1250  -1000 1250))
+      (outline (path signal 100  6000 -1250  6000 1250))
+      (pin Round[A]Pad_1600.000000_um 1 0 0)
+      (pin Round[A]Pad_1600.000000_um 2 5000 0)
+    )
+    (image Resistor_THT:R_Array_SIP11
+      (outline (path signal 120  -1440 -1400  26840 -1400))
+      (outline (path signal 120  26840 -1400  26840 1400))
+      (outline (path signal 120  -1440 1400  -1440 -1400))
+      (outline (path signal 120  1270 1400  1270 -1400))
+      (outline (path signal 120  26840 1400  -1440 1400))
+      (outline (path signal 50  -1700 -1650  27100 -1650))
+      (outline (path signal 50  27100 -1650  27100 1650))
+      (outline (path signal 50  -1700 1650  -1700 -1650))
+      (outline (path signal 50  27100 1650  -1700 1650))
+      (outline (path signal 100  -1290 -1250  26690 -1250))
+      (outline (path signal 100  26690 -1250  26690 1250))
+      (outline (path signal 100  -1290 1250  -1290 -1250))
+      (outline (path signal 100  1270 1250  1270 -1250))
+      (outline (path signal 100  26690 1250  -1290 1250))
+      (pin Rect[A]Pad_1600.000000x1600.000000_um 1 0 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 2 2540 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 3 5080 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 4 7620 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 5 10160 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 6 12700 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 7 15240 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 8 17780 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 9 20320 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 10 22860 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 11 25400 0)
+    )
+    (image "Package_DIP:DIP-8_W7.62mm"
+      (outline (path signal 120  1160 1330  1160 -8950))
+      (outline (path signal 120  1160 -8950  6460 -8950))
+      (outline (path signal 120  2810 1330  1160 1330))
+      (outline (path signal 120  6460 1330  4810 1330))
+      (outline (path signal 120  6460 -8950  6460 1330))
+      (outline (polygon signal 0  4750 1330  4761.46 1365.27  4791.46 1387.06  4828.54 1387.06
+            4858.54 1365.27  4870 1330  4851.95 1135.23  4798.42 947.084
+            4711.23 771.982  4593.35 615.883  4448.79 484.102  4282.48 381.127
+            4100.08 310.465  3907.8 274.522  3712.2 274.522  3519.92 310.465
+            3337.52 381.127  3171.21 484.102  3026.65 615.883  2908.77 771.982
+            2821.58 947.084  2768.05 1135.23  2750 1330  2761.46 1365.27
+            2791.46 1387.06  2828.54 1387.06  2858.54 1365.27  2870 1330
+            2870 1237.42  2906.12 1055.81  2976.98 884.743  3079.86 730.785
+            3210.78 599.855  3364.74 496.983  3535.81 426.124  3717.42 390
+            3902.58 390  4084.19 426.124  4255.26 496.983  4409.22 599.855
+            4540.15 730.785  4643.02 884.743  4713.88 1055.81  4750 1237.42
+            4750 1330))
+      (outline (path signal 50  -1100 1550  -1100 -9150))
+      (outline (path signal 50  -1100 -9150  8700 -9150))
+      (outline (path signal 50  8700 1550  -1100 1550))
+      (outline (path signal 50  8700 -9150  8700 1550))
+      (outline (path signal 100  635 270  1635 1270))
+      (outline (path signal 100  635 -8890  635 270))
+      (outline (path signal 100  1635 1270  6985 1270))
+      (outline (path signal 100  6985 1270  6985 -8890))
+      (outline (path signal 100  6985 -8890  635 -8890))
+      (pin Rect[A]Pad_1600.000000x1600.000000_um 1 0 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 2 0 -2540)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 3 0 -5080)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 4 0 -7620)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 5 7620 -7620)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 6 7620 -5080)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 7 7620 -2540)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 8 7620 0)
+    )
+    (image Capacitor_THT:C_Disc_D7.5mm_W5.0mm_P5.00mm
+      (outline (path signal 120  -1370 2620  -1370 -2620))
+      (outline (path signal 120  -1370 2620  6370 2620))
+      (outline (path signal 120  -1370 -2620  6370 -2620))
+      (outline (path signal 120  6370 2620  6370 -2620))
+      (outline (path signal 50  -1500 2750  -1500 -2750))
+      (outline (path signal 50  -1500 -2750  6500 -2750))
+      (outline (path signal 50  6500 2750  -1500 2750))
+      (outline (path signal 50  6500 -2750  6500 2750))
+      (outline (path signal 100  -1250 2500  -1250 -2500))
+      (outline (path signal 100  -1250 -2500  6250 -2500))
+      (outline (path signal 100  6250 2500  -1250 2500))
+      (outline (path signal 100  6250 -2500  6250 2500))
+      (pin Round[A]Pad_2000.000000_um 1 0 0)
+      (pin Round[A]Pad_2000.000000_um 2 5000 0)
+    )
+    (image Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm::1
+      (outline (path signal 120  -620 1370  -620 925))
+      (outline (path signal 120  -620 1370  5620 1370))
+      (outline (path signal 120  -620 -925  -620 -1370))
+      (outline (path signal 120  -620 -1370  5620 -1370))
+      (outline (path signal 120  5620 1370  5620 925))
+      (outline (path signal 120  5620 -925  5620 -1370))
+      (outline (path signal 50  -1050 1500  -1050 -1500))
+      (outline (path signal 50  -1050 -1500  6050 -1500))
+      (outline (path signal 50  6050 1500  -1050 1500))
+      (outline (path signal 50  6050 -1500  6050 1500))
+      (outline (path signal 100  -500 1250  -500 -1250))
+      (outline (path signal 100  -500 -1250  5500 -1250))
+      (outline (path signal 100  5500 1250  -500 1250))
+      (outline (path signal 100  5500 -1250  5500 1250))
+      (pin Round[A]Pad_1600.000000_um 1 0 0)
+      (pin Round[A]Pad_1600.000000_um 2 5000 0)
+    )
+    (image Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical
+      (outline (path signal 120  -1330 -1270  -1330 -24190))
+      (outline (path signal 120  -1330 -1270  1330 -1270))
+      (outline (path signal 120  -1330 -24190  1330 -24190))
+      (outline (path signal 120  0 1330  1330 1330))
+      (outline (path signal 120  1330 1330  1330 0))
+      (outline (path signal 120  1330 -1270  1330 -24190))
+      (outline (path signal 50  -1800 1800  1750 1800))
+      (outline (path signal 50  -1800 -24600  -1800 1800))
+      (outline (path signal 50  1750 1800  1750 -24600))
+      (outline (path signal 50  1750 -24600  -1800 -24600))
+      (outline (path signal 100  -1270 1270  635 1270))
+      (outline (path signal 100  -1270 -24130  -1270 1270))
+      (outline (path signal 100  635 1270  1270 635))
+      (outline (path signal 100  1270 635  1270 -24130))
+      (outline (path signal 100  1270 -24130  -1270 -24130))
+      (pin Rect[A]Pad_1700.000000x1700.000000_um 1 0 0)
+      (pin Round[A]Pad_1700.000000_um 2 0 -2540)
+      (pin Round[A]Pad_1700.000000_um 3 0 -5080)
+      (pin Round[A]Pad_1700.000000_um 4 0 -7620)
+      (pin Round[A]Pad_1700.000000_um 5 0 -10160)
+      (pin Round[A]Pad_1700.000000_um 6 0 -12700)
+      (pin Round[A]Pad_1700.000000_um 7 0 -15240)
+      (pin Round[A]Pad_1700.000000_um 8 0 -17780)
+      (pin Round[A]Pad_1700.000000_um 9 0 -20320)
+      (pin Round[A]Pad_1700.000000_um 10 0 -22860)
+    )
+    (padstack Round[A]Pad_1400.000000_um
+      (shape (circle F.Cu 1400))
+      (shape (circle B.Cu 1400))
+      (attach off)
+    )
+    (padstack Round[A]Pad_1500.000000_um
+      (shape (circle F.Cu 1500))
+      (shape (circle B.Cu 1500))
+      (attach off)
+    )
+    (padstack Round[A]Pad_1600.000000_um
+      (shape (circle F.Cu 1600))
+      (shape (circle B.Cu 1600))
+      (attach off)
+    )
+    (padstack Round[A]Pad_1700.000000_um
+      (shape (circle F.Cu 1700))
+      (shape (circle B.Cu 1700))
+      (attach off)
+    )
+    (padstack Round[A]Pad_1800.000000_um
+      (shape (circle F.Cu 1800))
+      (shape (circle B.Cu 1800))
+      (attach off)
+    )
+    (padstack Round[A]Pad_2000.000000_um
+      (shape (circle F.Cu 2000))
+      (shape (circle B.Cu 2000))
+      (attach off)
+    )
+    (padstack Round[A]Pad_2032.000000_um
+      (shape (circle F.Cu 2032))
+      (shape (circle B.Cu 2032))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_1400.000000x1400.000000_um
+      (shape (path F.Cu 1400  0 0  0 0))
+      (shape (path B.Cu 1400  0 0  0 0))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_2400.000000x1600.000000_um
+      (shape (path F.Cu 1600  -400 0  400 0))
+      (shape (path B.Cu 1600  -400 0  400 0))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_1600.000000x1600.000000_um
+      (shape (path F.Cu 1600  0 0  0 0))
+      (shape (path B.Cu 1600  0 0  0 0))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_1700.000000x1700.000000_um
+      (shape (path F.Cu 1700  0 0  0 0))
+      (shape (path B.Cu 1700  0 0  0 0))
+      (attach off)
+    )
+    (padstack RoundRect[A]Pad_1400.000000x1400.000000_250.951000_um_0.000000_0
+      (shape (polygon F.Cu 0  -700.951 450  -681.848 546.035  -627.449 627.449  -546.035 681.848
+            -449.999 700.95  450 700.951  546.035 681.848  627.449 627.449
+            681.848 546.035  700.95 449.999  700.951 -450  681.848 -546.035
+            627.449 -627.449  546.035 -681.848  449.999 -700.95  -450 -700.951
+            -546.035 -681.848  -627.449 -627.449  -681.848 -546.035  -700.95 -449.999
+            -700.951 450))
+      (shape (polygon B.Cu 0  -700.951 450  -681.848 546.035  -627.449 627.449  -546.035 681.848
+            -449.999 700.95  450 700.951  546.035 681.848  627.449 627.449
+            681.848 546.035  700.95 449.999  700.951 -450  681.848 -546.035
+            627.449 -627.449  546.035 -681.848  449.999 -700.95  -450 -700.951
+            -546.035 -681.848  -627.449 -627.449  -681.848 -546.035  -700.95 -449.999
+            -700.951 450))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_2032.000000x2032.000000_um
+      (shape (rect F.Cu -1016 -1016 1016 1016))
+      (shape (rect B.Cu -1016 -1016 1016 1016))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_2400.000000x1600.000000_um
+      (shape (rect F.Cu -1200 -800 1200 800))
+      (shape (rect B.Cu -1200 -800 1200 800))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_1600.000000x1600.000000_um
+      (shape (rect F.Cu -800 -800 800 800))
+      (shape (rect B.Cu -800 -800 800 800))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_1700.000000x1700.000000_um
+      (shape (rect F.Cu -850 -850 850 850))
+      (shape (rect B.Cu -850 -850 850 850))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_1800.000000x1800.000000_um
+      (shape (rect F.Cu -900 -900 900 900))
+      (shape (rect B.Cu -900 -900 900 900))
+      (attach off)
+    )
+    (padstack "Via[0-1]_600:300_um"
+      (shape (circle F.Cu 600))
+      (shape (circle B.Cu 600))
+      (attach off)
+    )
+  )
+  (network
+    (net +5V
+      (pins J10-1 J10-2 IC550-12 C502-1 R20-2 RN1-1 IC560-40 C504-1 R22-2 C508-1 J562-1
+        J634-1 J634-2 IC7-16 IC530-14 R13-1 C506-1 J564-1 C510-1 R12-1 J632-1 J632-2
+        IC240-2 IC240-3 IC240-10 IC240-12 IC240-14 C514-1 IC250-2 IC250-3 IC250-10
+        IC250-12 IC250-14 J6-1 J6-2 J6-3 IC510-4 IC510-8 R506-1 IC520-14 R23-2 R21-2
+        C512-1)
+    )
+    (net DUART_FREQ
+      (pins J1-1)
+    )
+    (net IRQ4
+      (pins J10-32 IC550-33)
+    )
+    (net IRQ5
+      (pins J10-34 IC550-35)
+    )
+    (net IRQ6
+      (pins J10-36 IC560-21)
+    )
+    (net IRQ7
+      (pins J10-38 IC240-8)
+    )
+    (net IRQ1
+      (pins J10-28 IC250-8)
+    )
+    (net "R{slash}*W"
+      (pins J10-23 IC550-43 IC560-8)
+    )
+    (net *BusGrant_ARD12
+      (pins J10-42 IC520-13)
+    )
+    (net DBus_29
+      (pins J10-14 IC550-1 IC560-18)
+    )
+    (net DBus_30
+      (pins J10-16 IC550-2 IC560-22)
+    )
+    (net DBus_31
+      (pins J10-18 IC550-3 IC560-19)
+    )
+    (net PT_PA0
+      (pins IC550-4 J632-3)
+    )
+    (net PT_PA1
+      (pins IC550-5 J632-4)
+    )
+    (net PT_PA2
+      (pins IC550-6 J632-5)
+    )
+    (net PT_PA3
+      (pins IC550-7 J632-6)
+    )
+    (net PT_PA4
+      (pins IC550-8 J632-7)
+    )
+    (net PT_PA5
+      (pins IC550-9 J632-8)
+    )
+    (net PT_PA6
+      (pins IC550-10 J632-9)
+    )
+    (net PT_PA7
+      (pins IC550-11 J632-10)
+    )
+    (net PT_H1
+      (pins IC550-13 BAR1-2 J632-11)
+    )
+    (net PT_H2
+      (pins IC550-14 BAR1-1 J632-12)
+    )
+    (net PT_H3
+      (pins IC550-15 J634-11)
+    )
+    (net PT_H4
+      (pins IC550-16 J634-12)
+    )
+    (net PT_PB0
+      (pins IC550-17 J634-3 BAR1-10)
+    )
+    (net PT_PB1
+      (pins IC550-18 J634-4 BAR1-9)
+    )
+    (net PT_PB2
+      (pins IC550-19 J634-5 BAR1-8)
+    )
+    (net PT_PB3
+      (pins IC550-20 J634-6 BAR1-7)
+    )
+    (net PT_PB4
+      (pins IC550-21 J634-7 BAR1-6)
+    )
+    (net PT_PB5
+      (pins IC550-22 J634-8 BAR1-5)
+    )
+    (net PT_PB6
+      (pins IC550-23 J634-9 BAR1-4)
+    )
+    (net PT_PB7
+      (pins IC550-24 J634-10 BAR1-3)
+    )
+    (net *CS_68230
+      (pins J10-13 IC550-41)
+    )
+    (net DBus_24
+      (pins J10-4 IC550-44 IC560-25)
+    )
+    (net DBus_25
+      (pins J10-6 IC550-45 IC560-16)
+    )
+    (net DBus_26
+      (pins J10-8 IC550-46 IC560-24)
+    )
+    (net DBus_27
+      (pins J10-10 IC550-47 IC560-17)
+    )
+    (net DBus_28
+      (pins J10-12 IC550-48 IC560-23)
+    )
+    (net DA_IP3_A
+      (pins IC560-2)
+    )
+    (net DA_IP1_A
+      (pins IC560-4 J562-9)
+    )
+    (net DA_IP0_A
+      (pins J8-2 R524-2)
+    )
+    (net DA_OP1_A
+      (pins IC560-12 J562-2)
+    )
+    (net DA_OP3_A
+      (pins IC560-13 J562-4)
+    )
+    (net DA_OP0_A
+      (pins J8-1 R522-2)
+    )
+    (net DA_OP7_A
+      (pins IC560-15 J4-7)
+    )
+    (net DA_OP6_A
+      (pins IC560-26 J4-5)
+    )
+    (net DA_OP4_A
+      (pins IC560-27 J562-5 J4-1)
+    )
+    (net DA_OP2_A
+      (pins IC560-28 J562-3)
+    )
+    (net *CS_68681A
+      (pins J10-15 IC560-35)
+    )
+    (net DA_IP2_A
+      (pins IC560-36 J564-6)
+    )
+    (net DA_IP5_A
+      (pins IC560-38)
+    )
+    (net DA_IP4_A
+      (pins IC560-39)
+    )
+    (net *BusRequest_ARD11
+      (pins J10-40 IC520-11)
+    )
+    (net *RESET
+      (pins J10-37 IC550-39 RN1-9 IC560-34 IC530-8 IC520-1)
+    )
+    (net *HALT
+      (pins J10-35 RN1-8 IC530-6 IC520-9)
+    )
+    (net "Net-(IC560-X2)"
+      (pins Y2-1 IC560-33 C4-1)
+    )
+    (net "Net-(IC560-X1{slash}CLK)"
+      (pins Y2-2 IC560-32 R506-2 C5-1)
+    )
+    (net *IACK7
+      (pins J10-21 IC240-13)
+    )
+    (net *IACK6
+      (pins J10-26 IC560-37)
+    )
+    (net *IACK5
+      (pins J10-24 IC550-36)
+    )
+    (net *IACK4
+      (pins J10-22 IC550-37)
+    )
+    (net *IACK1
+      (pins J10-19 IC250-13)
+    )
+    (net "Net-(D1-Red1-K)"
+      (pins R17-1 "D1-Red1"-1)
+    )
+    (net "Net-(D1-Red1-A)"
+      (pins "D1-Red1"-2 IC520-8)
+    )
+    (net "Net-(D2-Green1-K)"
+      (pins "D2-Green1"-1 R16-1)
+    )
+    (net "Net-(D2-Green1-A)"
+      (pins "D2-Green1"-2 IC520-2)
+    )
+    (net "Net-(D3-Blue1-K)"
+      (pins "D3-Blue1"-1 R18-1)
+    )
+    (net "Net-(D3-Blue1-A)"
+      (pins "D3-Blue1"-2 IC520-10)
+    )
+    (net "Net-(D4-Yellow1-K)"
+      (pins "D4-Yellow1"-1 R19-1)
+    )
+    (net "Net-(D4-Yellow1-A)"
+      (pins "D4-Yellow1"-2 IC520-12)
+    )
+    (net ABus_4
+      (pins J10-11 IC550-25)
+    )
+    (net 68230_TIN
+      (pins IC550-32 J1-2 J1-4 J1-6 J1-8 J1-10 J1-12 J1-14 J1-16 J1-18 J1-20 J1-22
+        J1-24 J1-26 J1-28 J1-30 J1-32)
+    )
+    (net ABus_3
+      (pins J10-9 IC550-26 IC560-6)
+    )
+    (net ABus_2
+      (pins J10-7 IC550-27 IC560-5)
+    )
+    (net CLK_n16
+      (pins IC7-1 J1-27)
+    )
+    (net CLK_n8
+      (pins IC7-7 J1-13)
+    )
+    (net RXDB_1
+      (pins J6-6 J6-7 R520-2)
+    )
+    (net TXDB_1
+      (pins R518-2 J6-4 J6-5)
+    )
+    (net TXDA_1
+      (pins R508-2 J7-7)
+    )
+    (net RXDA_1
+      (pins R510-2 J7-3)
+    )
+    (net DA_OP5_A
+      (pins IC560-14 J4-3)
+    )
+    (net GND
+      (pins J10-43 J10-44 J10-45 J10-46 J10-47 J10-48 SW2-2 SW2-4 SW2-5 SW2-6 SW1-2
+        SW1-4 SW1-5 SW1-6 IC550-38 C502-2 IC560-20 C504-2 C508-2 J562-12 R17-2 J634-13
+        J634-14 IC7-8 IC7-12 C3-2 IC530-7 R19-2 C506-2 J564-10 C510-2 Reset1-1 Reset1-1@1
+        J632-13 J632-14 IC240-7 C514-2 C4-2 RN103-1 IC250-7 J6-8 J6-9 J6-10 IC510-1
+        R18-2 C2-2 IC520-3 IC520-5 IC520-7 C1-2 C5-2 R16-2 C512-2 R11-2)
+    )
+    (net 68230_CLK
+      (pins IC550-40 J1-3)
+    )
+    (net CLK_n17
+      (pins IC7-2 J1-29)
+    )
+    (net CLK_n18
+      (pins IC7-3 J1-31)
+    )
+    (net CLK_n10
+      (pins IC7-4 J1-17)
+    )
+    (net CLK_n9
+      (pins IC7-5 J1-15)
+    )
+    (net CLK_n11
+      (pins IC7-6 J1-19)
+    )
+    (net CLK_n13
+      (pins IC7-13 J1-23)
+    )
+    (net CLK_n12
+      (pins IC7-14 J1-21)
+    )
+    (net CLK_n14
+      (pins IC7-15 J1-25)
+    )
+    (net "Net-(IC560-TXDB)"
+      (pins IC560-11 R518-1)
+    )
+    (net "Net-(IC560-RXDB)"
+      (pins IC560-10 R520-1)
+    )
+    (net "unconnected-(IC550-PC0-Pad30)"
+      (pins IC550-30)
+    )
+    (net "unconnected-(IC550-PC1-Pad31)"
+      (pins IC550-31)
+    )
+    (net "unconnected-(IC550-DMAREQ{slash}PC4-Pad34)"
+      (pins IC550-34)
+    )
+    (net "Net-(IC560-TXDA)"
+      (pins IC560-30 R508-1)
+    )
+    (net "Net-(IC560-RXDA)"
+      (pins IC560-31 R510-1)
+    )
+    (net "unconnected-(J562-Pin_7-Pad7)"
+      (pins J562-7)
+    )
+    (net "unconnected-(J564-Pin_4-Pad4)"
+      (pins J564-4)
+    )
+    (net "unconnected-(RN1-R5-Pad6)"
+      (pins RN1-6)
+    )
+    (net "unconnected-(RN1-R6-Pad7)"
+      (pins RN1-7)
+    )
+    (net CLK_n4
+      (pins J10-33 IC7-11 J1-11)
+    )
+    (net ABus_1
+      (pins J10-5 IC550-28 IC560-3)
+    )
+    (net ABus_0
+      (pins J10-3 IC550-29 IC560-1)
+    )
+    (net *DTACK_68681_68230
+      (pins J10-39 IC550-42 IC560-9)
+    )
+    (net CLK_n1
+      (pins J10-27 J1-5)
+    )
+    (net CLK_n2
+      (pins J10-29 J1-7)
+    )
+    (net CLK_n3
+      (pins J10-31 J1-9)
+    )
+    (net "unconnected-(IC7-O-Pad9)"
+      (pins IC7-9)
+    )
+    (net "unconnected-(IC7-O-Pad10)"
+      (pins IC7-10)
+    )
+    (net "Net-(RN103-R1)"
+      (pins BAR1-11 RN103-2)
+    )
+    (net "Net-(RN103-R2)"
+      (pins BAR1-12 RN103-3)
+    )
+    (net "Net-(RN103-R3)"
+      (pins BAR1-13 RN103-4)
+    )
+    (net "Net-(RN103-R4)"
+      (pins BAR1-14 RN103-5)
+    )
+    (net "Net-(RN103-R5)"
+      (pins BAR1-15 RN103-6)
+    )
+    (net "Net-(RN103-R6)"
+      (pins BAR1-16 RN103-7)
+    )
+    (net "Net-(RN103-R7)"
+      (pins BAR1-17 RN103-8)
+    )
+    (net "Net-(RN103-R8)"
+      (pins BAR1-18 RN103-9)
+    )
+    (net "Net-(RN103-R9)"
+      (pins BAR1-19 RN103-10)
+    )
+    (net "Net-(RN103-R10)"
+      (pins BAR1-20 RN103-11)
+    )
+    (net "Net-(IC240A-~{R})"
+      (pins SW1-3 RN1-4 IC240-1)
+    )
+    (net "Net-(IC240A-~{S})"
+      (pins SW1-1 RN1-5 IC240-4)
+    )
+    (net "unconnected-(IC240A-Q-Pad5)"
+      (pins IC240-5)
+    )
+    (net "Net-(IC240A-~{Q})"
+      (pins IC240-6 IC240-11)
+    )
+    (net "unconnected-(IC240B-Q-Pad9)"
+      (pins IC240-9)
+    )
+    (net "Net-(IC250A-~{R})"
+      (pins SW2-3 RN1-2 IC250-1)
+    )
+    (net "Net-(IC250A-~{S})"
+      (pins SW2-1 RN1-3 IC250-4)
+    )
+    (net "unconnected-(IC250A-Q-Pad5)"
+      (pins IC250-5)
+    )
+    (net "Net-(IC250A-~{Q})"
+      (pins IC250-6 IC250-11)
+    )
+    (net "unconnected-(IC250B-Q-Pad9)"
+      (pins IC250-9)
+    )
+    (net "Net-(D5-Green1-K)"
+      (pins IC530-2 "D5-Green1"-1)
+    )
+    (net "Net-(D5-Green1-A)"
+      (pins R20-1 "D5-Green1"-2)
+    )
+    (net "Net-(D6-Red1-K)"
+      (pins IC530-4 "D6-Red1"-1)
+    )
+    (net "Net-(D6-Red1-A)"
+      (pins "D6-Red1"-2 R21-1)
+    )
+    (net "Net-(D7-Blue1-K)"
+      (pins IC530-10 "D7-Blue1"-1)
+    )
+    (net "Net-(D7-Blue1-A)"
+      (pins R22-1 "D7-Blue1"-2)
+    )
+    (net "Net-(D8-Yellow1-K)"
+      (pins IC530-12 "D8-Yellow1"-1)
+    )
+    (net "Net-(D8-Yellow1-A)"
+      (pins R23-1 "D8-Yellow1"-2)
+    )
+    (net "Net-(IC510-TRIG)"
+      (pins R12-2 Reset1-2 Reset1-2@1 IC510-2 C1-1 R11-1)
+    )
+    (net "Net-(IC510-CONT)"
+      (pins IC510-5 C2-1)
+    )
+    (net "Net-(IC510-DIS)"
+      (pins C3-1 R13-2 IC510-6 IC510-7)
+    )
+    (net "Net-(IC510-OUT)"
+      (pins IC530-5 IC530-9 IC510-3)
+    )
+    (net "Net-(J4-Pin_2)"
+      (pins IC530-1 J4-2)
+    )
+    (net "Net-(J4-Pin_4)"
+      (pins IC530-3 J4-4)
+    )
+    (net "Net-(J4-Pin_6)"
+      (pins IC530-11 J4-6)
+    )
+    (net "Net-(J4-Pin_8)"
+      (pins IC530-13 J4-8)
+    )
+    (net "unconnected-(J562-Pin_6-Pad6)"
+      (pins J562-6)
+    )
+    (net "unconnected-(J564-Pin_3-Pad3)"
+      (pins J564-3)
+    )
+    (net "unconnected-(J564-Pin_5-Pad5)"
+      (pins J564-5)
+    )
+    (net "unconnected-(J8-Pin_3-Pad3)"
+      (pins J8-3)
+    )
+    (net "unconnected-(J8-Pin_4-Pad4)"
+      (pins J8-4)
+    )
+    (net "unconnected-(J8-Pin_6-Pad6)"
+      (pins J8-6)
+    )
+    (net "unconnected-(J562-Pin_11-Pad11)"
+      (pins J562-11)
+    )
+    (net "unconnected-(J562-Pin_8-Pad8)"
+      (pins J562-8)
+    )
+    (net "unconnected-(J564-Pin_7-Pad7)"
+      (pins J564-7)
+    )
+    (net "unconnected-(J564-Pin_9-Pad9)"
+      (pins J564-9)
+    )
+    (net "unconnected-(J564-Pin_8-Pad8)"
+      (pins J564-8)
+    )
+    (net "unconnected-(J564-Pin_2-Pad2)"
+      (pins J564-2)
+    )
+    (net "Net-(IC560-IP0)"
+      (pins IC560-7 R524-1)
+    )
+    (net "Net-(IC560-OP0)"
+      (pins IC560-29 R522-1)
+    )
+    (net "Net-(J7-Pin_2)"
+      (pins J7-2 J7-9)
+    )
+    (net FTDI_232_RX
+      (pins J7-4)
+    )
+    (net "unconnected-(J7-Pin_5-Pad5)"
+      (pins J7-5)
+    )
+    (net "unconnected-(J7-Pin_1-Pad1)"
+      (pins J7-1)
+    )
+    (net FTDI_232_TX
+      (pins J7-8)
+    )
+    (net "Net-(J7-Pin_10)"
+      (pins J7-6 J7-10)
+    )
+    (net "unconnected-(J8-Pin_5-Pad5)"
+      (pins J8-5)
+    )
+    (net "unconnected-(J562-Pin_10-Pad10)"
+      (pins J562-10)
+    )
+    (net "unconnected-(IC520-Pad4)"
+      (pins IC520-4)
+    )
+    (net "unconnected-(IC520-Pad6)"
+      (pins IC520-6)
+    )
+    (net CLK_OUT
+      (pins J10-25)
+    )
+    (net "unconnected-(J10-Pin_41-Pad41)"
+      (pins J10-41)
+    )
+    (net *IACK3
+      (pins J10-20)
+    )
+    (net *CS_AUX44
+      (pins J10-17)
+    )
+    (net IRQ3
+      (pins J10-30)
+    )
+    (class kicad_default *BusGrant_ARD12 *BusRequest_ARD11 *CS_68230 *CS_68681A
+      *CS_AUX44 *DTACK_68681_68230 *HALT *IACK1 *IACK3 *IACK4 *IACK5 *IACK6
+      *IACK7 *RESET +5V 68230_CLK 68230_TIN ABus_0 ABus_1 ABus_2 ABus_3 ABus_4
+      CLK_OUT CLK_n1 CLK_n10 CLK_n11 CLK_n12 CLK_n13 CLK_n14 CLK_n16 CLK_n17
+      CLK_n18 CLK_n2 CLK_n3 CLK_n4 CLK_n8 CLK_n9 DA_IP0_A DA_IP1_A DA_IP2_A
+      DA_IP3_A DA_IP4_A DA_IP5_A DA_OP0_A DA_OP1_A DA_OP2_A DA_OP3_A DA_OP4_A
+      DA_OP5_A DA_OP6_A DA_OP7_A DBus_24 DBus_25 DBus_26 DBus_27 DBus_28 DBus_29
+      DBus_30 DBus_31 DUART_FREQ FTDI_232_RX FTDI_232_TX GND IRQ1 IRQ3 IRQ4
+      IRQ5 IRQ6 IRQ7 "Net-(D1-Red1-A)" "Net-(D1-Red1-K)" "Net-(D2-Green1-A)"
+      "Net-(D2-Green1-K)" "Net-(D3-Blue1-A)" "Net-(D3-Blue1-K)" "Net-(D4-Yellow1-A)"
+      "Net-(D4-Yellow1-K)" "Net-(D5-Green1-A)" "Net-(D5-Green1-K)" "Net-(D6-Red1-A)"
+      "Net-(D6-Red1-K)" "Net-(D7-Blue1-A)" "Net-(D7-Blue1-K)" "Net-(D8-Yellow1-A)"
+      "Net-(D8-Yellow1-K)" "Net-(IC240A-~{Q})" "Net-(IC240A-~{R})" "Net-(IC240A-~{S})"
+      "Net-(IC250A-~{Q})" "Net-(IC250A-~{R})" "Net-(IC250A-~{S})" "Net-(IC510-CONT)"
+      "Net-(IC510-DIS)" "Net-(IC510-OUT)" "Net-(IC510-TRIG)" "Net-(IC560-IP0)"
+      "Net-(IC560-OP0)" "Net-(IC560-RXDA)" "Net-(IC560-RXDB)" "Net-(IC560-TXDA)"
+      "Net-(IC560-TXDB)" "Net-(IC560-X1{slash}CLK)" "Net-(IC560-X2)" "Net-(J4-Pin_2)"
+      "Net-(J4-Pin_4)" "Net-(J4-Pin_6)" "Net-(J4-Pin_8)" "Net-(J7-Pin_10)"
+      "Net-(J7-Pin_2)" "Net-(RN103-R1)" "Net-(RN103-R10)" "Net-(RN103-R2)"
+      "Net-(RN103-R3)" "Net-(RN103-R4)" "Net-(RN103-R5)" "Net-(RN103-R6)"
+      "Net-(RN103-R7)" "Net-(RN103-R8)" "Net-(RN103-R9)" PT_H1 PT_H2 PT_H3
+      PT_H4 PT_PA0 PT_PA1 PT_PA2 PT_PA3 PT_PA4 PT_PA5 PT_PA6 PT_PA7 PT_PB0
+      PT_PB1 PT_PB2 PT_PB3 PT_PB4 PT_PB5 PT_PB6 PT_PB7 RXDA_1 RXDB_1 "R{slash}*W"
+      TXDA_1 TXDB_1 "unconnected-(IC240A-Q-Pad5)" "unconnected-(IC240B-Q-Pad9)"
+      "unconnected-(IC250A-Q-Pad5)" "unconnected-(IC250B-Q-Pad9)" "unconnected-(IC520-Pad4)"
+      "unconnected-(IC520-Pad6)" "unconnected-(IC550-DMAREQ{slash}PC4-Pad34)"
+      "unconnected-(IC550-PC0-Pad30)" "unconnected-(IC550-PC1-Pad31)" "unconnected-(IC7-O-Pad10)"
+      "unconnected-(IC7-O-Pad9)" "unconnected-(J10-Pin_41-Pad41)" "unconnected-(J562-Pin_10-Pad10)"
+      "unconnected-(J562-Pin_11-Pad11)" "unconnected-(J562-Pin_6-Pad6)" "unconnected-(J562-Pin_7-Pad7)"
+      "unconnected-(J562-Pin_8-Pad8)" "unconnected-(J564-Pin_2-Pad2)" "unconnected-(J564-Pin_3-Pad3)"
+      "unconnected-(J564-Pin_4-Pad4)" "unconnected-(J564-Pin_5-Pad5)" "unconnected-(J564-Pin_7-Pad7)"
+      "unconnected-(J564-Pin_8-Pad8)" "unconnected-(J564-Pin_9-Pad9)" "unconnected-(J7-Pin_1-Pad1)"
+      "unconnected-(J7-Pin_5-Pad5)" "unconnected-(J8-Pin_3-Pad3)" "unconnected-(J8-Pin_4-Pad4)"
+      "unconnected-(J8-Pin_5-Pad5)" "unconnected-(J8-Pin_6-Pad6)" "unconnected-(RN1-R5-Pad6)"
+      "unconnected-(RN1-R6-Pad7)"
+      (circuit
+        (use_via "Via[0-1]_600:300_um")
+      )
+      (rule
+        (width 200)
+        (clearance 200)
+      )
+    )
+  )
+  (wiring
+  )
+)

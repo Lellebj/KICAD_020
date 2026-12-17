@@ -1,0 +1,106 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "de2e20ff-c635-44bc-987b-a6d672226b31")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 39.37 89.535)
+		(size 73.025 31.75)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "30fc9e33-55db-4452-b4a2-fa6fdd08fef7")
+		(property "Sheetname" "FPU 68882"
+			(at 39.37 88.8234 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "FPU_68682_V2.0.kicad_sch"
+			(at 39.37 121.8696 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SRAM32_Board_V2.0"
+				(path "/de2e20ff-c635-44bc-987b-a6d672226b31"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 39.37 41.275)
+		(size 73.025 34.29)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fb3f0d5d-8e66-43cf-9e9b-806dbc6ca431")
+		(property "Sheetname" "4M 32-bit SRAM AS6C4008"
+			(at 39.37 40.5634 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MEM_Decode_SRAM-AS6C4008_V2.0.kicad_sch"
+			(at 39.37 76.1496 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SRAM32_Board_V2.0"
+				(path "/de2e20ff-c635-44bc-987b-a6d672226b31"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
